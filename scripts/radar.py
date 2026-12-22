@@ -1,14 +1,11 @@
 #!/usr/bin/env python3
 """
-radar.py - Genera gráficos radar SVG estilo Cyberpunk: Edgerunners / Terminal.
+radar.py - Genera gráficos radar SVG estilo terminal Linux limpia.
 Solo usa la biblioteca estándar de Python.
 
 Uso:
   python3 scripts/radar.py --data assets/skills.json -o assets/radar-skills
-  python3 scripts/radar.py --data assets/langmix.json -o assets/radar-langs --accent cyan
-
-También soporta estadísticas reales desde la API de GitHub:
-  python3 scripts/radar.py --github emanuup -o assets/radar-langs --accent cyan
+  python3 scripts/radar.py --data assets/langmix.json -o assets/radar-langs --accent green
 """
 
 from __future__ import annotations
@@ -24,68 +21,60 @@ from pathlib import Path
 
 THEMES = {
     "dark": {
-        "bg": "#0b0b12",
-        "panel": "#10101b",
-        "border": "#26263d",
-        "grid": "#242842",
-        "spoke": "#1c2036",
-        "label": "#e6e8f2",
-        "value": "#fcee0a",
-        "title": "#fcee0a",
-        "subtitle": "#7c84a3",
-        "scanline": "#ffffff",
-        "scan_op": "0.025",
+        "bg": "#0f141e",
+        "panel": "#131a29",
+        "border": "#2b3548",
+        "grid": "#263147",
+        "spoke": "#1e273a",
+        "label": "#e6edf3",
+        "value": "#79c0ff",
+        "title": "#e6edf3",
+        "subtitle": "#7d899f",
         "accents": {
-            "yellow": {
-                "fill": "#fcee0a",
-                "stroke": "#fcee0a",
-                "vertex": "#00f0ff",
-                "corner": "#00f0ff",
-                "glow": "#fcee0a",
-                "badge_bg": "#fcee0a",
-                "badge_fg": "#09090f",
+            "blue": {
+                "fill": "#79c0ff",
+                "stroke": "#79c0ff",
+                "vertex": "#a5b4fc",
+                "badge_bg": "#1d2638",
+                "badge_fg": "#79c0ff",
+                "badge_border": "#3a4d6d",
             },
-            "cyan": {
-                "fill": "#00f0ff",
-                "stroke": "#00f0ff",
-                "vertex": "#ff0055",
-                "corner": "#fcee0a",
-                "glow": "#00f0ff",
-                "badge_bg": "#00f0ff",
-                "badge_fg": "#09090f",
+            "green": {
+                "fill": "#7ee787",
+                "stroke": "#7ee787",
+                "vertex": "#79c0ff",
+                "badge_bg": "#162620",
+                "badge_fg": "#7ee787",
+                "badge_border": "#2e5a41",
             },
         },
     },
     "light": {
-        "bg": "#f5f3e6",
-        "panel": "#fffef7",
-        "border": "#1b1b29",
-        "grid": "#c9c6b4",
-        "spoke": "#dad7c5",
-        "label": "#11111c",
-        "value": "#b8003c",
-        "title": "#11111c",
-        "subtitle": "#4e536b",
-        "scanline": "#000000",
-        "scan_op": "0.022",
+        "bg": "#f6f8fa",
+        "panel": "#ffffff",
+        "border": "#d0d7de",
+        "grid": "#d8dee4",
+        "spoke": "#e6eaef",
+        "label": "#1f2328",
+        "value": "#0969da",
+        "title": "#1f2328",
+        "subtitle": "#57606a",
         "accents": {
-            "yellow": {
-                "fill": "#e5c800",
-                "stroke": "#9c7e00",
-                "vertex": "#d60049",
-                "corner": "#007c91",
-                "glow": "#e5c800",
-                "badge_bg": "#fcee0a",
-                "badge_fg": "#0b0b12",
+            "blue": {
+                "fill": "#0969da",
+                "stroke": "#0969da",
+                "vertex": "#6639ba",
+                "badge_bg": "#ddf4ff",
+                "badge_fg": "#0969da",
+                "badge_border": "#80ccff",
             },
-            "cyan": {
-                "fill": "#008da3",
-                "stroke": "#00697a",
-                "vertex": "#d60049",
-                "corner": "#b89600",
-                "glow": "#008da3",
-                "badge_bg": "#00f0ff",
-                "badge_fg": "#0b0b12",
+            "green": {
+                "fill": "#1a7f37",
+                "stroke": "#1a7f37",
+                "vertex": "#0969da",
+                "badge_bg": "#dafbe1",
+                "badge_fg": "#1a7f37",
+                "badge_border": "#82e596",
             },
         },
     },
@@ -150,7 +139,7 @@ def from_github(user: str, token: str | None, limit: int, exclude: set[str], cur
     top = sorted(totals.items(), key=lambda kv: -kv[1])[:limit]
     peak = top[0][1]
     axes = [(n, round(100 * (c / peak) ** curve, 1)) for n, c in top]
-    return f"{user.upper()} // LANG MIX", axes
+    return f"{user} · lang mix", axes
 
 
 def ring(radius: float, n: int, start: float = -math.pi / 2):
@@ -177,88 +166,51 @@ def render(
     a = c["accents"][accent]
     n = len(axes)
 
-    w, h = 520, 460
+    w, h = 520, 456
     cx, cy = w / 2, 232.0
     r = 104.0
     label_r = r + 24.0
-    cut = 22
 
     outer = ring(r, n)
     vals = [max(0.0, min(100.0, v)) for _, v in axes]
 
-    uid = f"{theme}-{accent}-{tag.lower()}"
-    frame_pts = f"{cut},2 {w-2},2 {w-2},{h-cut} {w-cut},{h-2} 2,{h-2} 2,{cut}"
-    inner_pts = f"{cut+2},10 {w-10},10 {w-10},{h-cut-2} {w-cut-2},{h-10} 10,{h-10} 10,{cut+2}"
-
     parts: list[str] = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" '
         f'viewBox="0 0 {w} {h}" role="img" aria-label="{esc(title)}">',
-        "<defs>",
-        f'<filter id="glow-{uid}" x="-30%" y="-30%" width="160%" height="160%">'
-        f'<feGaussianBlur stdDeviation="3.2" result="blur"/>'
-        f'<feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>'
-        f"</filter>",
-        f'<pattern id="scan-{uid}" width="4" height="4" patternUnits="userSpaceOnUse">'
-        f'<rect width="4" height="1" fill="{c["scanline"]}" fill-opacity="{c["scan_op"]}"/>'
-        f"</pattern>",
-        f'<linearGradient id="fill-{uid}" x1="0" y1="0" x2="1" y2="1">'
-        f'<stop offset="0%" stop-color="{a["fill"]}" stop-opacity="0.34"/>'
-        f'<stop offset="100%" stop-color="{a["corner"]}" stop-opacity="0.14"/>'
-        f"</linearGradient>",
-        "</defs>",
-        # Chamfered outer container
-        f'<polygon points="{frame_pts}" fill="{c["bg"]}" stroke="{c["border"]}" stroke-width="2"/>',
-        f'<polygon points="{inner_pts}" fill="{c["panel"]}" stroke="{a["corner"]}" stroke-width="1" stroke-opacity="0.35"/>',
-        # Corner HUD accents (Edgerunners brackets)
-        f'<polyline points="2,{cut+14} 2,{cut} {cut},2 {cut+28},2" fill="none" stroke="{a["stroke"]}" stroke-width="2.5"/>',
-        f'<polyline points="{w-cut-28},{h-2} {w-cut},{h-2} {w-2},{h-cut} {w-2},{h-cut-14}" fill="none" stroke="{a["corner"]}" stroke-width="2.5"/>',
+        # Clean rounded terminal card
+        f'<rect width="{w}" height="{h}" rx="14" fill="{c["bg"]}" stroke="{c["border"]}" stroke-width="1.5"/>',
+        f'<rect x="10" y="10" width="{w - 20}" height="{h - 20}" rx="10" fill="{c["panel"]}" stroke="{c["border"]}" stroke-width="1"/>',
         # Header bar
-        f'<rect x="24" y="20" width="6" height="22" fill="{a["stroke"]}"/>',
-        f'<text x="38" y="36" font-family="{FONT}" font-size="14" font-weight="700" '
-        f'letter-spacing="1.4" fill="{c["title"]}">{esc(title)}</text>',
-        # HUD tag pill
-        f'<polygon points="{w-96},20 {w-22},20 {w-22},36 {w-28},42 {w-96},42" fill="{a["badge_bg"]}"/>',
-        f'<text x="{w-59}" y="35" text-anchor="middle" font-family="{FONT}" font-size="10.5" '
-        f'font-weight="800" letter-spacing="1" fill="{a["badge_fg"]}">{esc(tag)}</text>',
-        f'<line x1="22" y1="54" x2="{w-22}" y2="54" stroke="{c["border"]}" stroke-width="1"/>',
-        f'<line x1="22" y1="54" x2="118" y2="54" stroke="{a["corner"]}" stroke-width="2"/>',
-        # Subtle scanline overlay
-        f'<polygon points="{inner_pts}" fill="url(#scan-{uid})" pointer-events="none"/>',
+        f'<text x="28" y="38" font-family="{FONT}" font-size="13.5" font-weight="700" '
+        f'fill="{c["title"]}">{esc(title.lower())}</text>',
+        f'<rect x="{w - 102}" y="21" width="76" height="23" rx="11.5" fill="{a["badge_bg"]}" '
+        f'stroke="{a["badge_border"]}" stroke-width="1"/>',
+        f'<text x="{w - 64}" y="36.5" text-anchor="middle" font-family="{FONT}" font-size="10.5" '
+        f'font-weight="600" fill="{a["badge_fg"]}">{esc(tag)}</text>',
+        f'<line x1="24" y1="54" x2="{w - 24}" y2="54" stroke="{c["border"]}" stroke-width="1"/>',
         # Chart origin group
         f'<g transform="translate({cx:.1f},{cy:.1f})">',
     ]
 
-    # Concentric grid polygons
     for k in range(rings, 0, -1):
         rr = r * k / rings
         pts = " ".join(f"{x:.1f},{y:.1f}" for x, y in ring(rr, n))
-        dash = ' stroke-dasharray="4 3"' if k % 2 == 1 else ""
         parts.append(
             f'<polygon points="{pts}" fill="none" stroke="{c["grid"]}" '
-            f'stroke-width="{1.2 if k == rings else 0.9}"{dash}/>'
+            f'stroke-width="1" opacity="{0.45 + 0.45 * k / rings:.2f}"/>'
         )
-        # Numeric ring tick on top spoke
         pct = int(round(100 * k / rings))
         parts.append(
             f'<text x="5" y="{-rr + 11:.1f}" font-family="{FONT}" font-size="8.5" '
             f'fill="{c["subtitle"]}" opacity="0.8">{pct}</text>'
         )
 
-    # Spokes
     for x, y in outer:
         parts.append(
             f'<line x1="0" y1="0" x2="{x:.1f}" y2="{y:.1f}" '
             f'stroke="{c["spoke"]}" stroke-width="1"/>'
         )
 
-    # Center crosshair
-    parts.append(
-        f'<circle cx="0" cy="0" r="3" fill="none" stroke="{a["corner"]}" stroke-width="1.2"/>'
-        f'<line x1="-8" y1="0" x2="8" y2="0" stroke="{a["corner"]}" stroke-width="0.9" opacity="0.6"/>'
-        f'<line x1="0" y1="-8" x2="0" y2="8" stroke="{a["corner"]}" stroke-width="0.9" opacity="0.6"/>'
-    )
-
-    # Data polygon
     shape = [(px * v / 100.0, py * v / 100.0) for (px, py), v in zip(outer, vals)]
     shape_pts = " ".join(f"{x:.1f},{y:.1f}" for x, y in shape)
 
@@ -270,28 +222,22 @@ def render(
             'keySplines="0.22 1 0.36 1" fill="freeze"/>'
         )
     parts.append(
-        f'<polygon points="{shape_pts}" fill="url(#fill-{uid})" '
-        f'stroke="{a["stroke"]}" stroke-width="2.4" stroke-linejoin="miter" '
-        f'filter="url(#glow-{uid})"/>'
+        f'<polygon points="{shape_pts}" fill="{a["fill"]}" fill-opacity="0.20" '
+        f'stroke="{a["stroke"]}" stroke-width="2.2" stroke-linejoin="round"/>'
     )
     for x, y in shape:
         parts.append(
-            f'<rect x="{x-3.3:.1f}" y="{y-3.3:.1f}" width="6.6" height="6.6" '
-            f'transform="rotate(45 {x:.1f} {y:.1f})" fill="{a["vertex"]}" '
-            f'stroke="{c["bg"]}" stroke-width="1.2"/>'
+            f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.6" fill="{a["vertex"]}" '
+            f'stroke="{c["panel"]}" stroke-width="1.3"/>'
         )
     parts.append("</g>")
 
-    # Axis labels
-    for i, ((label, val), (ox_u, oy_u)) in enumerate(zip(axes, ring(1.0, n))):
+    for (label, val), (ox_u, oy_u) in zip(axes, ring(1.0, n)):
         lx = ox_u * label_r
         ly = oy_u * label_r
         if abs(ox_u) < 0.2:
             anchor = "middle"
-            if oy_u < 0:
-                ly -= 6
-            else:
-                ly += 10
+            ly += -6 if oy_u < 0 else 10
         elif ox_u > 0:
             anchor = "start"
             lx += 2
@@ -301,28 +247,25 @@ def render(
 
         parts.append(
             f'<text x="{lx:.1f}" y="{ly:.1f}" text-anchor="{anchor}" '
-            f'font-family="{FONT}" font-size="11.5" font-weight="700" '
+            f'font-family="{FONT}" font-size="11.5" font-weight="600" '
             f'fill="{c["label"]}">{esc(label)}</text>'
         )
         if show_values:
             parts.append(
-                f'<text x="{lx:.1f}" y="{ly + 13.5:.1f}" text-anchor="{anchor}" '
-                f'font-family="{FONT}" font-size="10" font-weight="700" '
-                f'fill="{c["value"]}">[{val:g}%]</text>'
+                f'<text x="{lx:.1f}" y="{ly + 14:.1f}" text-anchor="{anchor}" '
+                f'font-family="{FONT}" font-size="10" fill="{c["value"]}">{val:g}%</text>'
             )
 
     parts.append("</g>")
 
-    # Footer telemetry line
+    # Footer
     parts.append(
-        f'<line x1="22" y1="{h-36}" x2="{w-22}" y2="{h-36}" stroke="{c["border"]}" stroke-width="1"/>'
-        f'<text x="24" y="{h-19}" font-family="{FONT}" font-size="10" '
-        f'fill="{c["subtitle"]}">SYS://EMANUUP · AXES:{n} · MODE:{theme.upper()}</text>'
-        f'<circle cx="{w-30}" cy="{h-22}" r="3.5" fill="#00ff9c">'
-        f'<animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>'
-        f'</circle>'
-        f'<text x="{w-42}" y="{h-19}" text-anchor="end" font-family="{FONT}" font-size="10" '
-        f'font-weight="700" fill="#00c77b">LIVE</text>'
+        f'<line x1="24" y1="{h - 38}" x2="{w - 24}" y2="{h - 38}" stroke="{c["border"]}" stroke-width="1"/>'
+        f'<text x="28" y="{h - 20}" font-family="{FONT}" font-size="10.5" '
+        f'fill="{c["subtitle"]}">emanuup · axes: {n} · theme: {theme}</text>'
+        f'<circle cx="{w - 34}" cy="{h - 23}" r="3.5" fill="#56d364"/>'
+        f'<text x="{w - 46}" y="{h - 20}" text-anchor="end" font-family="{FONT}" font-size="10.5" '
+        f'fill="{c["subtitle"]}">healthy</text>'
     )
     parts.append("</svg>")
     return "\n".join(parts) + "\n"
@@ -334,8 +277,8 @@ def main():
     src.add_argument("--data", type=Path, default=Path("assets/skills.json"))
     src.add_argument("--github", metavar="USER")
     p.add_argument("-o", "--out", type=Path, default=Path("assets/radar-skills"))
-    p.add_argument("--accent", choices=("yellow", "cyan"), default="yellow")
-    p.add_argument("--tag", default="SYS_01")
+    p.add_argument("--accent", choices=("blue", "green"), default="blue")
+    p.add_argument("--tag", default="skills")
     p.add_argument("--rings", type=int, default=4)
     p.add_argument("--limit", type=int, default=6)
     p.add_argument("--exclude", default="makefile,dockerfile,batchfile,powershell")

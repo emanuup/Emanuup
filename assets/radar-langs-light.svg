@@ -1,58 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="460" viewBox="0 0 520 460" role="img" aria-label="CORE RUNTIME &amp; CLI">
-<defs>
-<filter id="glow-light-cyan-cli_02" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3.2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-<pattern id="scan-light-cyan-cli_02" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000000" fill-opacity="0.022"/></pattern>
-<linearGradient id="fill-light-cyan-cli_02" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#008da3" stop-opacity="0.34"/><stop offset="100%" stop-color="#b89600" stop-opacity="0.14"/></linearGradient>
-</defs>
-<polygon points="22,2 518,2 518,438 498,458 2,458 2,22" fill="#f5f3e6" stroke="#1b1b29" stroke-width="2"/>
-<polygon points="24,10 510,10 510,436 496,450 10,450 10,24" fill="#fffef7" stroke="#b89600" stroke-width="1" stroke-opacity="0.35"/>
-<polyline points="2,36 2,22 22,2 50,2" fill="none" stroke="#00697a" stroke-width="2.5"/>
-<polyline points="470,458 498,458 518,438 518,424" fill="none" stroke="#b89600" stroke-width="2.5"/>
-<rect x="24" y="20" width="6" height="22" fill="#00697a"/>
-<text x="38" y="36" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" letter-spacing="1.4" fill="#11111c">CORE RUNTIME &amp; CLI</text>
-<polygon points="424,20 498,20 498,36 492,42 424,42" fill="#00f0ff"/>
-<text x="461" y="35" text-anchor="middle" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" font-weight="800" letter-spacing="1" fill="#0b0b12">CLI_02</text>
-<line x1="22" y1="54" x2="498" y2="54" stroke="#1b1b29" stroke-width="1"/>
-<line x1="22" y1="54" x2="118" y2="54" stroke="#b89600" stroke-width="2"/>
-<polygon points="24,10 510,10 510,436 496,450 10,450 10,24" fill="url(#scan-light-cyan-cli_02)" pointer-events="none"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="456" viewBox="0 0 520 456" role="img" aria-label="CORE RUNTIME &amp; CLI">
+<rect width="520" height="456" rx="14" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+<rect x="10" y="10" width="500" height="436" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="28" y="38" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5" font-weight="700" fill="#1f2328">core runtime &amp; cli</text>
+<rect x="418" y="21" width="76" height="23" rx="11.5" fill="#dafbe1" stroke="#82e596" stroke-width="1"/>
+<text x="456" y="36.5" text-anchor="middle" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" font-weight="600" fill="#1a7f37">runtime</text>
+<line x1="24" y1="54" x2="496" y2="54" stroke="#d0d7de" stroke-width="1"/>
 <g transform="translate(260.0,232.0)">
-<polygon points="0.0,-104.0 90.1,-52.0 90.1,52.0 0.0,104.0 -90.1,52.0 -90.1,-52.0" fill="none" stroke="#c9c6b4" stroke-width="1.2"/>
-<text x="5" y="-93.0" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="8.5" fill="#4e536b" opacity="0.8">100</text>
-<polygon points="0.0,-78.0 67.5,-39.0 67.5,39.0 0.0,78.0 -67.5,39.0 -67.5,-39.0" fill="none" stroke="#c9c6b4" stroke-width="0.9" stroke-dasharray="4 3"/>
-<text x="5" y="-67.0" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="8.5" fill="#4e536b" opacity="0.8">75</text>
-<polygon points="0.0,-52.0 45.0,-26.0 45.0,26.0 0.0,52.0 -45.0,26.0 -45.0,-26.0" fill="none" stroke="#c9c6b4" stroke-width="0.9"/>
-<text x="5" y="-41.0" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="8.5" fill="#4e536b" opacity="0.8">50</text>
-<polygon points="0.0,-26.0 22.5,-13.0 22.5,13.0 0.0,26.0 -22.5,13.0 -22.5,-13.0" fill="none" stroke="#c9c6b4" stroke-width="0.9" stroke-dasharray="4 3"/>
-<text x="5" y="-15.0" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="8.5" fill="#4e536b" opacity="0.8">25</text>
-<line x1="0" y1="0" x2="0.0" y2="-104.0" stroke="#dad7c5" stroke-width="1"/>
-<line x1="0" y1="0" x2="90.1" y2="-52.0" stroke="#dad7c5" stroke-width="1"/>
-<line x1="0" y1="0" x2="90.1" y2="52.0" stroke="#dad7c5" stroke-width="1"/>
-<line x1="0" y1="0" x2="0.0" y2="104.0" stroke="#dad7c5" stroke-width="1"/>
-<line x1="0" y1="0" x2="-90.1" y2="52.0" stroke="#dad7c5" stroke-width="1"/>
-<line x1="0" y1="0" x2="-90.1" y2="-52.0" stroke="#dad7c5" stroke-width="1"/>
-<circle cx="0" cy="0" r="3" fill="none" stroke="#b89600" stroke-width="1.2"/><line x1="-8" y1="0" x2="8" y2="0" stroke="#b89600" stroke-width="0.9" opacity="0.6"/><line x1="0" y1="-8" x2="0" y2="8" stroke="#b89600" stroke-width="0.9" opacity="0.6"/>
+<polygon points="0.0,-104.0 90.1,-52.0 90.1,52.0 0.0,104.0 -90.1,52.0 -90.1,-52.0" fill="none" stroke="#d8dee4" stroke-width="1" opacity="0.90"/>
+<text x="5" y="-93.0" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="8.5" fill="#57606a" opacity="0.8">100</text>
+<polygon points="0.0,-78.0 67.5,-39.0 67.5,39.0 0.0,78.0 -67.5,39.0 -67.5,-39.0" fill="none" stroke="#d8dee4" stroke-width="1" opacity="0.79"/>
+<text x="5" y="-67.0" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="8.5" fill="#57606a" opacity="0.8">75</text>
+<polygon points="0.0,-52.0 45.0,-26.0 45.0,26.0 0.0,52.0 -45.0,26.0 -45.0,-26.0" fill="none" stroke="#d8dee4" stroke-width="1" opacity="0.68"/>
+<text x="5" y="-41.0" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="8.5" fill="#57606a" opacity="0.8">50</text>
+<polygon points="0.0,-26.0 22.5,-13.0 22.5,13.0 0.0,26.0 -22.5,13.0 -22.5,-13.0" fill="none" stroke="#d8dee4" stroke-width="1" opacity="0.56"/>
+<text x="5" y="-15.0" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="8.5" fill="#57606a" opacity="0.8">25</text>
+<line x1="0" y1="0" x2="0.0" y2="-104.0" stroke="#e6eaef" stroke-width="1"/>
+<line x1="0" y1="0" x2="90.1" y2="-52.0" stroke="#e6eaef" stroke-width="1"/>
+<line x1="0" y1="0" x2="90.1" y2="52.0" stroke="#e6eaef" stroke-width="1"/>
+<line x1="0" y1="0" x2="0.0" y2="104.0" stroke="#e6eaef" stroke-width="1"/>
+<line x1="0" y1="0" x2="-90.1" y2="52.0" stroke="#e6eaef" stroke-width="1"/>
+<line x1="0" y1="0" x2="-90.1" y2="-52.0" stroke="#e6eaef" stroke-width="1"/>
 <g>
 <animateTransform attributeName="transform" type="scale" values="0.06;1" dur="1.0s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
-<polygon points="0.0,-95.7 79.3,-45.8 77.5,44.7 0.0,77.0 -64.8,37.4 -63.0,-36.4" fill="url(#fill-light-cyan-cli_02)" stroke="#00697a" stroke-width="2.4" stroke-linejoin="miter" filter="url(#glow-light-cyan-cli_02)"/>
-<rect x="-3.3" y="-99.0" width="6.6" height="6.6" transform="rotate(45 0.0 -95.7)" fill="#d60049" stroke="#f5f3e6" stroke-width="1.2"/>
-<rect x="76.0" y="-49.1" width="6.6" height="6.6" transform="rotate(45 79.3 -45.8)" fill="#d60049" stroke="#f5f3e6" stroke-width="1.2"/>
-<rect x="74.2" y="41.4" width="6.6" height="6.6" transform="rotate(45 77.5 44.7)" fill="#d60049" stroke="#f5f3e6" stroke-width="1.2"/>
-<rect x="-3.3" y="73.7" width="6.6" height="6.6" transform="rotate(45 0.0 77.0)" fill="#d60049" stroke="#f5f3e6" stroke-width="1.2"/>
-<rect x="-68.1" y="34.1" width="6.6" height="6.6" transform="rotate(45 -64.8 37.4)" fill="#d60049" stroke="#f5f3e6" stroke-width="1.2"/>
-<rect x="-66.3" y="-39.7" width="6.6" height="6.6" transform="rotate(45 -63.0 -36.4)" fill="#d60049" stroke="#f5f3e6" stroke-width="1.2"/>
+<polygon points="0.0,-95.7 79.3,-45.8 77.5,44.7 0.0,77.0 -64.8,37.4 -63.0,-36.4" fill="#1a7f37" fill-opacity="0.20" stroke="#1a7f37" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="0.0" cy="-95.7" r="3.6" fill="#0969da" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="79.3" cy="-45.8" r="3.6" fill="#0969da" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="77.5" cy="44.7" r="3.6" fill="#0969da" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="0.0" cy="77.0" r="3.6" fill="#0969da" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="-64.8" cy="37.4" r="3.6" fill="#0969da" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="-63.0" cy="-36.4" r="3.6" fill="#0969da" stroke="#ffffff" stroke-width="1.3"/>
 </g>
-<text x="0.0" y="-134.0" text-anchor="middle" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" font-weight="700" fill="#11111c">Linux CLI</text>
-<text x="0.0" y="-120.5" text-anchor="middle" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="700" fill="#b8003c">[92%]</text>
-<text x="112.9" y="-64.0" text-anchor="start" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" font-weight="700" fill="#11111c">Python</text>
-<text x="112.9" y="-50.5" text-anchor="start" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="700" fill="#b8003c">[88%]</text>
-<text x="112.9" y="64.0" text-anchor="start" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" font-weight="700" fill="#11111c">Bash / Shell</text>
-<text x="112.9" y="77.5" text-anchor="start" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="700" fill="#b8003c">[86%]</text>
-<text x="0.0" y="138.0" text-anchor="middle" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" font-weight="700" fill="#11111c">HTML</text>
-<text x="0.0" y="151.5" text-anchor="middle" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="700" fill="#b8003c">[74%]</text>
-<text x="-112.9" y="64.0" text-anchor="end" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" font-weight="700" fill="#11111c">CSS</text>
-<text x="-112.9" y="77.5" text-anchor="end" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="700" fill="#b8003c">[72%]</text>
-<text x="-112.9" y="-64.0" text-anchor="end" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" font-weight="700" fill="#11111c">JavaScript</text>
-<text x="-112.9" y="-50.5" text-anchor="end" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="700" fill="#b8003c">[70%]</text>
+<text x="0.0" y="-134.0" text-anchor="middle" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" font-weight="600" fill="#1f2328">Linux CLI</text>
+<text x="0.0" y="-120.0" text-anchor="middle" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#0969da">92%</text>
+<text x="112.9" y="-64.0" text-anchor="start" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" font-weight="600" fill="#1f2328">Python</text>
+<text x="112.9" y="-50.0" text-anchor="start" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#0969da">88%</text>
+<text x="112.9" y="64.0" text-anchor="start" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" font-weight="600" fill="#1f2328">Bash / Shell</text>
+<text x="112.9" y="78.0" text-anchor="start" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#0969da">86%</text>
+<text x="0.0" y="138.0" text-anchor="middle" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" font-weight="600" fill="#1f2328">HTML</text>
+<text x="0.0" y="152.0" text-anchor="middle" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#0969da">74%</text>
+<text x="-112.9" y="64.0" text-anchor="end" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" font-weight="600" fill="#1f2328">CSS</text>
+<text x="-112.9" y="78.0" text-anchor="end" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#0969da">72%</text>
+<text x="-112.9" y="-64.0" text-anchor="end" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" font-weight="600" fill="#1f2328">JavaScript</text>
+<text x="-112.9" y="-50.0" text-anchor="end" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#0969da">70%</text>
 </g>
-<line x1="22" y1="424" x2="498" y2="424" stroke="#1b1b29" stroke-width="1"/><text x="24" y="441" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#4e536b">SYS://EMANUUP · AXES:6 · MODE:LIGHT</text><circle cx="490" cy="438" r="3.5" fill="#00ff9c"><animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/></circle><text x="478" y="441" text-anchor="end" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="700" fill="#00c77b">LIVE</text>
+<line x1="24" y1="418" x2="496" y2="418" stroke="#d0d7de" stroke-width="1"/><text x="28" y="436" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#57606a">emanuup · axes: 6 · theme: light</text><circle cx="486" cy="433" r="3.5" fill="#56d364"/><text x="474" y="436" text-anchor="end" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#57606a">healthy</text>
 </svg>
