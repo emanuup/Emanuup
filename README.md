@@ -44,26 +44,28 @@
   <tbody>
     <tr>
       <td width="50%" valign="top"><code>├─ 🐧 os_terminal:</code><br><br>
-        <img src="https://skillicons.dev/icons?i=linux&amp;theme=dark" height="48" alt="Linux">
-        <img src="assets/icon-terminal.svg" height="48" alt="Terminal">
-        <img src="https://skillicons.dev/icons?i=bash&amp;theme=dark" height="48" alt="Bash"><br>
+        <img src="https://skillicons.dev/icons?i=linux&amp;theme=dark" height="44" alt="Linux">
+        <img src="assets/icon-terminal.svg" height="44" alt="Terminal">
+        <img src="https://skillicons.dev/icons?i=bash&amp;theme=dark" height="44" alt="Bash"><br>
         <sub><code>Linux · Terminal · Bash</code></sub>
       </td>
       <td width="50%" valign="top"><code>├─ ⌘ distros_desktops:</code><br><br>
-        <img src="https://skillicons.dev/icons?i=ubuntu,arch,fedora&amp;theme=dark" height="48" alt="Ubuntu, Arch/CachyOS y Fedora">
-        <img src="https://cdn.simpleicons.org/hyprland/79c0ff?viewbox=auto" height="48" alt="Hyprland">
-        <img src="https://cdn.simpleicons.org/gnome/a5b4fc?viewbox=auto" height="48" alt="GNOME">
-        <img src="https://cdn.simpleicons.org/kde/79c0ff?viewbox=auto" height="48" alt="KDE"><br>
-        <sub><code>CachyOS · Ubuntu · Fedora · Hyprland · GNOME · KDE</code></sub>
+        <img src="https://skillicons.dev/icons?i=ubuntu,arch&amp;theme=dark" height="44" alt="Ubuntu y Arch/CachyOS">
+        <img src="assets/icon-fedora.svg" height="44" alt="Fedora"><br>
+        <img src="assets/icon-hyprland.svg" height="44" alt="Hyprland">
+        <img src="assets/icon-gnome.svg" height="44" alt="GNOME">
+        <img src="assets/icon-kde.svg" height="44" alt="KDE"><br>
+        <sub><code>Ubuntu · CachyOS · Fedora</code></sub><br>
+        <sub><code>Hyprland · GNOME · KDE</code></sub>
       </td>
     </tr>
     <tr>
       <td valign="top"><code>├─ ✦ languages_core:</code><br><br>
-        <img src="https://skillicons.dev/icons?i=python,js&amp;theme=dark" height="48" alt="Python y JavaScript"><br>
+        <img src="https://skillicons.dev/icons?i=python,js&amp;theme=dark" height="44" alt="Python y JavaScript"><br>
         <sub><code>Python · JavaScript</code></sub>
       </td>
       <td valign="top"><code>╰─ ▣ web_and_tools:</code><br><br>
-        <img src="https://skillicons.dev/icons?i=html,css,git&amp;theme=dark" height="48" alt="HTML, CSS y Git"><br>
+        <img src="https://skillicons.dev/icons?i=html,css,git&amp;theme=dark" height="44" alt="HTML, CSS y Git"><br>
         <sub><code>HTML · CSS · Git</code></sub>
       </td>
     </tr>
