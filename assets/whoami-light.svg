@@ -34,34 +34,31 @@
 
   <path d="M48 160H604" stroke="#d0d7de" stroke-width="1"/>
 
-  <text x="48" y="188" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="14.5">
+  <text x="48" y="190" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="14.5">
     <tspan fill="#57606a">location:</tspan>
     <tspan dx="14" fill="#6639ba" font-weight="600">Colombia</tspan>
     <tspan dx="10" fill="#57606a">·</tspan>
     <tspan dx="10" fill="#24292f">meta: trabajar en el extranjero</tspan>
   </text>
-  <text x="48" y="214" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="14.5">
-    <tspan fill="#57606a">routine:</tspan>
-    <tspan dx="22" fill="#24292f">trabajo entre semana · estudio findes</tspan>
-  </text>
-  <text x="48" y="240" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="14.5">
+  <text x="48" y="218" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="14.5">
     <tspan fill="#57606a">mission:</tspan>
     <tspan dx="22" fill="#1a7f37">absorber todo — sin límite de stack</tspan>
   </text>
 
-  <text x="48" y="279" fill="#1a7f37" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="18.5" font-weight="700">❯ ls expertise/</text>
-  <text x="48" y="308" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="14.5">
+  <text x="48" y="262" fill="#1a7f37" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="18.5" font-weight="700">❯ ls expertise/</text>
+  <text x="48" y="292" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5">
     <tspan fill="#0969da" font-weight="600">linux-rice/</tspan>
-    <tspan dx="16" fill="#24292f">Ubuntu + GNOME · CachyOS + Hyprland</tspan>
+    <tspan dx="18" fill="#24292f">Ubuntu + GNOME · CachyOS + Hyprland · Fedora + KDE</tspan>
   </text>
-  <text x="48" y="333" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="14.5">
+  <text x="48" y="317" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5">
     <tspan fill="#0969da" font-weight="600">core-stack/</tspan>
-    <tspan dx="16" fill="#24292f">Linux · Terminal · Bash · Python · Web</tspan>
+    <tspan dx="18" fill="#24292f">Linux · Terminal · Bash · Python · Web</tspan>
   </text>
-  <text x="48" y="358" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="14.5">
+  <text x="48" y="342" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5">
     <tspan fill="#0969da" font-weight="600">target-role/</tspan>
-    <tspan dx="8" fill="#24292f">IT Support · SysAdmin · Software Dev</tspan>
+    <tspan dx="10" fill="#24292f">Software Engineer | Cybersecurity</tspan>
   </text>
+  <text x="162" y="362" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5" fill="#24292f">SysAdmin · Software Dev</text>
 
   <!-- Right runtime panel with penguin.jpg -->
   <rect x="650" y="76" width="282" height="296" rx="10" fill="#ffffff" stroke="#c8d1da" stroke-width="1.4"/>

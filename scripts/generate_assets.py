@@ -133,34 +133,31 @@ def whoami_svg(theme: str, penguin_uri: str) -> str:
 
   <path d="M48 160H604" stroke="{c['frame']}" stroke-width="1"/>
 
-  <text x="48" y="188" font-family="{FONT}" font-size="14.5">
+  <text x="48" y="190" font-family="{FONT}" font-size="14.5">
     <tspan fill="{c['muted']}">location:</tspan>
     <tspan dx="14" fill="{c['accent']}" font-weight="600">Colombia</tspan>
     <tspan dx="10" fill="{c['muted']}">·</tspan>
     <tspan dx="10" fill="{c['text']}">meta: trabajar en el extranjero</tspan>
   </text>
-  <text x="48" y="214" font-family="{FONT}" font-size="14.5">
-    <tspan fill="{c['muted']}">routine:</tspan>
-    <tspan dx="22" fill="{c['text']}">trabajo entre semana · estudio findes</tspan>
-  </text>
-  <text x="48" y="240" font-family="{FONT}" font-size="14.5">
+  <text x="48" y="218" font-family="{FONT}" font-size="14.5">
     <tspan fill="{c['muted']}">mission:</tspan>
     <tspan dx="22" fill="{c['prompt']}">absorber todo — sin límite de stack</tspan>
   </text>
 
-  <text x="48" y="279" fill="{c['prompt']}" font-family="{FONT}" font-size="18.5" font-weight="700">❯ ls expertise/</text>
-  <text x="48" y="308" font-family="{FONT}" font-size="14.5">
+  <text x="48" y="262" fill="{c['prompt']}" font-family="{FONT}" font-size="18.5" font-weight="700">❯ ls expertise/</text>
+  <text x="48" y="292" font-family="{FONT}" font-size="13.5">
     <tspan fill="{c['folder']}" font-weight="600">linux-rice/</tspan>
-    <tspan dx="16" fill="{c['text']}">Ubuntu + GNOME · CachyOS + Hyprland</tspan>
+    <tspan dx="18" fill="{c['text']}">Ubuntu + GNOME · CachyOS + Hyprland · Fedora + KDE</tspan>
   </text>
-  <text x="48" y="333" font-family="{FONT}" font-size="14.5">
+  <text x="48" y="317" font-family="{FONT}" font-size="13.5">
     <tspan fill="{c['folder']}" font-weight="600">core-stack/</tspan>
-    <tspan dx="16" fill="{c['text']}">Linux · Terminal · Bash · Python · Web</tspan>
+    <tspan dx="18" fill="{c['text']}">Linux · Terminal · Bash · Python · Web</tspan>
   </text>
-  <text x="48" y="358" font-family="{FONT}" font-size="14.5">
+  <text x="48" y="342" font-family="{FONT}" font-size="13.5">
     <tspan fill="{c['folder']}" font-weight="600">target-role/</tspan>
-    <tspan dx="8" fill="{c['text']}">IT Support · SysAdmin · Software Dev</tspan>
+    <tspan dx="10" fill="{c['text']}">Software Engineer | Cybersecurity</tspan>
   </text>
+  <text x="162" y="362" font-family="{FONT}" font-size="13.5" fill="{c['text']}">SysAdmin · Software Dev</text>
 
   <!-- Right runtime panel with penguin.jpg -->
   <rect x="650" y="76" width="282" height="296" rx="10" fill="{c['panel']}" stroke="{c['border_soft']}" stroke-width="1.4"/>
