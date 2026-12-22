@@ -84,12 +84,12 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/radar-skills-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/radar-skills-light.svg">
-    <img src="assets/radar-skills-dark.svg" width="440" alt="Radar de habilidades y sistemas de emanuup">
-  </picture>&nbsp;
+    <img src="assets/radar-skills-dark.svg" width="380" alt="Radar de habilidades y sistemas de emanuup">
+  </picture>&nbsp;&nbsp;
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/radar-langs-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/radar-langs-light.svg">
-    <img src="assets/radar-langs-dark.svg" width="440" alt="Radar de runtime CLI y lenguajes de emanuup">
+    <img src="assets/radar-langs-dark.svg" width="380" alt="Radar de runtime CLI y lenguajes de emanuup">
   </picture>
 </p>
 
