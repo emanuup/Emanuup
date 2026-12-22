@@ -9,7 +9,7 @@
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=700&amp;size=22&amp;duration=2800&amp;pause=800&amp;color=79C0FF&amp;center=true&amp;vCenter=true&amp;width=780&amp;lines=root%40emanuup%3A~%24+whoami;Estudiante+de+Ingenier%C3%ADa+de+Software;Linux+%2B+Hyprland+%2F+GNOME+ricer;Aspirante+IT+Support;la+conciencia+tambi%C3%A9n+es+un+protocolo" alt="Prompt animado de terminal">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=700&amp;size=22&amp;duration=2800&amp;pause=800&amp;color=79C0FF&amp;center=true&amp;vCenter=true&amp;width=780&amp;lines=root%40emanuup%3A~%24+whoami;Estudiante+de+Ingenier%C3%ADa+de+Software;Linux+%2B+Hyprland+%2F+GNOME+%2F+KDE+ricer;Software+Engineer+%7C+Cybersecurity;la+conciencia+tambi%C3%A9n+es+un+protocolo" alt="Prompt animado de terminal">
 
 <br>
 
@@ -50,10 +50,11 @@
         <sub><code>Linux · Terminal · Bash</code></sub>
       </td>
       <td width="50%" valign="top"><code>├─ ⌘ distros_desktops:</code><br><br>
-        <img src="https://skillicons.dev/icons?i=ubuntu,arch&amp;theme=dark" height="48" alt="Ubuntu y Arch/CachyOS">
+        <img src="https://skillicons.dev/icons?i=ubuntu,arch,fedora&amp;theme=dark" height="48" alt="Ubuntu, Arch/CachyOS y Fedora">
         <img src="https://cdn.simpleicons.org/hyprland/79c0ff?viewbox=auto" height="48" alt="Hyprland">
-        <img src="https://cdn.simpleicons.org/gnome/a5b4fc?viewbox=auto" height="48" alt="GNOME"><br>
-        <sub><code>Ubuntu · CachyOS · Hyprland · GNOME</code></sub>
+        <img src="https://cdn.simpleicons.org/gnome/a5b4fc?viewbox=auto" height="48" alt="GNOME">
+        <img src="https://cdn.simpleicons.org/kde/79c0ff?viewbox=auto" height="48" alt="KDE"><br>
+        <sub><code>CachyOS · Ubuntu · Fedora · Hyprland · GNOME · KDE</code></sub>
       </td>
     </tr>
     <tr>
@@ -69,7 +70,7 @@
   </tbody>
   <tfoot>
     <tr>
-      <td colspan="2"><code>status: ready&nbsp;&nbsp;·&nbsp;&nbsp;shell: bash/tty&nbsp;&nbsp;·&nbsp;&nbsp;wm: hyprland / gnome</code></td>
+      <td colspan="2"><code>status: ready&nbsp;&nbsp;·&nbsp;&nbsp;shell: bash/tty&nbsp;&nbsp;·&nbsp;&nbsp;wm: hyprland / gnome / kde</code></td>
     </tr>
   </tfoot>
 </table>
@@ -99,7 +100,7 @@
 
 ## `$ ls -la ~/repos/`
 
-Mi setup actual corre sobre **Ubuntu + GNOME** personalizado, y en mi laptop mantengo un rice de **CachyOS + Hyprland** totalmente customizado en atajos, animaciones y barras.
+Mi setup actual corre sobre **Ubuntu + GNOME** personalizado, en mi laptop mantengo un rice de **CachyOS + Hyprland** totalmente customizado en atajos, animaciones y barras, y también uso **Fedora + KDE**.
 
 <div align="center">
 
