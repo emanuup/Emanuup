@@ -1,0 +1,30 @@
+{
+  "title": "SYSTEM & STACK RADAR",
+  "_comment": "Autoevaluación 0-100. Edita estos valores y ejecuta python3 scripts/radar.py para regenerar los SVGs.",
+  "axes": [
+    {
+      "label": "Linux & Rice",
+      "value": 90
+    },
+    {
+      "label": "Terminal & Bash",
+      "value": 86
+    },
+    {
+      "label": "Git & Dotfiles",
+      "value": 84
+    },
+    {
+      "label": "IT Support",
+      "value": 80
+    },
+    {
+      "label": "Python",
+      "value": 82
+    },
+    {
+      "label": "HTML/CSS/JS",
+      "value": 76
+    }
+  ]
+}

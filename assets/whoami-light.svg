@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="424" viewBox="0 0 960 424" role="img" aria-labelledby="title desc">
+  <title id="title">Emmanuel — Software Engineering Student &amp; Linux Ricer</title>
+  <desc id="desc">Tarjeta terminal estilo Cyberpunk Edgerunners con la información de whoami de Emmanuel.</desc>
+  <defs>
+    <linearGradient id="edge-grad-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#b89600"/>
+      <stop offset="50%" stop-color="#007c91"/>
+      <stop offset="100%" stop-color="#d60049"/>
+    </linearGradient>
+    <linearGradient id="core-sun-light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fcee0a"/>
+      <stop offset="100%" stop-color="#ff0055"/>
+    </linearGradient>
+    <pattern id="wscan-light" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#000000" fill-opacity="0.018"/>
+    </pattern>
+    <filter id="wglow-light" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Outer shell -->
+  <polygon points="22,2 958,2 958,402 938,422 2,422 2,22" fill="#f5f3e6" stroke="#19192a" stroke-width="2"/>
+  <polyline points="2,42 2,22 22,2 62,2" fill="none" stroke="#d60049" stroke-width="3"/>
+  <polyline points="898,422 938,422 958,402 958,382" fill="none" stroke="#007c91" stroke-width="3"/>
+
+  <!-- Window top bar -->
+  <rect x="28" y="24" width="12" height="12" fill="#d60049"/>
+  <rect x="46" y="24" width="12" height="12" fill="#e0bd00"/>
+  <rect x="64" y="24" width="12" height="12" fill="#007f55"/>
+  <text x="92" y="34" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5" font-weight="700" fill="#4c536b">root@emanuup  ·  netrunner-tty0  ·  signal: stable</text>
+  <polygon points="826,18 932,18 932,36 924,42 826,42" fill="#11111c"/>
+  <text x="879" y="34" text-anchor="middle" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" font-weight="800" letter-spacing="1" fill="#fcee0a">UID:1000</text>
+  <line x1="26" y1="54" x2="934" y2="54" stroke="#19192a" stroke-width="1"/>
+  <line x1="26" y1="54" x2="210" y2="54" stroke="#007c91" stroke-width="2"/>
+
+  <!-- Left panel: whoami + ls expertise -->
+  <polygon points="28,74 624,74 624,376 606,394 28,394" fill="#fffef7" stroke="#007c91" stroke-width="1.4" stroke-opacity="0.7"/>
+  <rect x="28" y="74" width="5" height="320" fill="#d60049"/>
+
+  <text x="48" y="106" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="17" font-weight="800" fill="#007f55">❯ whoami</text>
+  <text x="48" y="136" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="700" fill="#12121e">emmanuel</text>
+  <text x="136" y="136" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#4c536b">—</text>
+  <text x="158" y="136" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="15.5" font-weight="700" fill="#9e8200">Estudiante de Ing. de Software (técnico, 2026)</text>
+
+  <line x1="48" y1="154" x2="604" y2="154" stroke="#19192a" stroke-width="1"/>
+
+  <text x="48" y="182" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5" fill="#007c91">location:</text>
+  <text x="152" y="182" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5" font-weight="700" fill="#12121e">Colombia</text>
+  <text x="236" y="182" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5" fill="#4c536b">·</text>
+  <text x="252" y="182" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5" fill="#d60049">meta: vivir y trabajar en el extranjero</text>
+
+  <text x="48" y="209" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5" fill="#007c91">routine:</text>
+  <text x="152" y="209" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5" fill="#12121e">trabajo entre semana · estudio los fines de semana</text>
+
+  <text x="48" y="236" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5" fill="#007c91">mode:</text>
+  <text x="152" y="236" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5" fill="#12121e">personalización de escritorio Linux (ricing)</text>
+
+  <text x="48" y="263" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5" fill="#007c91">mission:</text>
+  <text x="152" y="263" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5" font-weight="700" fill="#007f55">absorber todo — sin límite de stack</text>
+
+  <text x="48" y="302" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="17" font-weight="800" fill="#007f55">❯ ls -1 expertise/</text>
+  <text x="48" y="330" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5" font-weight="700" fill="#d60049">linux-rice/</text>
+  <text x="180" y="330" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5" fill="#12121e">Ubuntu + GNOME  ·  CachyOS + Hyprland</text>
+  <text x="48" y="355" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5" font-weight="700" fill="#d60049">core-stack/</text>
+  <text x="180" y="355" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5" fill="#12121e">Linux · Terminal · Bash · Python · HTML · CSS · JS</text>
+  <text x="48" y="380" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5" font-weight="700" fill="#d60049">target-role/</text>
+  <text x="180" y="380" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5" fill="#12121e">IT Support · SysAdmin · Software Dev</text>
+
+  <!-- Right panel: Edgerunners runtime visor -->
+  <polygon points="650,74 932,74 932,376 914,394 650,394" fill="#fffef7" stroke="#d60049" stroke-width="1.4" stroke-opacity="0.8"/>
+  <rect x="650" y="74" width="282" height="4" fill="#007c91"/>
+  <text x="670" y="104" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="800" letter-spacing="1.2" fill="#9e8200">EDGERUNNERS.SYS</text>
+  <circle cx="904" cy="100" r="4.5" fill="#007f55">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.7s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Cyber sun + targeting reticle -->
+  <circle cx="791" cy="204" r="76" fill="none" stroke="#007c91" stroke-width="1" stroke-dasharray="6 5" opacity="0.55">
+    <animateTransform attributeName="transform" type="rotate" from="0 791 204" to="360 791 204" dur="22s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="791" cy="204" r="56" fill="url(#core-sun-light)" opacity="0.95"/>
+  <rect x="720" y="196" width="142" height="5" fill="#fffef7"/>
+  <rect x="720" y="210" width="142" height="6" fill="#fffef7"/>
+  <rect x="720" y="225" width="142" height="7" fill="#fffef7"/>
+  <rect x="720" y="242" width="142" height="9" fill="#fffef7"/>
+
+  <!-- Pulse wave lines -->
+  <path d="M674 282 C712 252, 746 306, 785 276 S860 250, 908 282" fill="none" stroke="#007c91" stroke-width="2.6" filter="url(#wglow-light)"/>
+  <path d="M674 298 C716 270, 748 320, 790 292 S862 272, 908 300" fill="none" stroke="#d60049" stroke-width="2" opacity="0.9"/>
+
+  <!-- Mini terminal readout inside right panel -->
+  <rect x="670" y="320" width="242" height="56" fill="#f8f6eb" stroke="#19192a" stroke-width="1"/>
+  <text x="682" y="340" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700" fill="#007f55">[conectando a la red...]</text>
+  <text x="682" y="356" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#007c91">señal estable — nodo activo</text>
+  <text x="682" y="370" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" fill="#4c536b">protocol: conscious_node_v2.6</text>
+
+  <!-- CRT Scanlines overlay -->
+  <polygon points="22,2 958,2 958,402 938,422 2,422 2,22" fill="url(#wscan-light)" pointer-events="none"/>
+</svg>

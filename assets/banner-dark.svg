@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="310" viewBox="0 0 960 310" role="img" aria-labelledby="title desc">
+  <title id="title">emanuup — Cyberpunk Edgerunners Linux Terminal Banner</title>
+  <desc id="desc">Banner estilo Cyberpunk Edgerunners con skyline nocturno, grid cibernético y telemetría Linux de Emmanuel.</desc>
+  <defs>
+    <clipPath id="clip-dark">
+      <polygon points="28,2 958,2 958,282 932,308 2,308 2,28"/>
+    </clipPath>
+    <linearGradient id="sky-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07070d"/>
+      <stop offset="55%" stop-color="#130f26"/>
+      <stop offset="100%" stop-color="#0a1724"/>
+    </linearGradient>
+    <linearGradient id="sun-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fcee0a"/>
+      <stop offset="100%" stop-color="#ff0055"/>
+    </linearGradient>
+    <linearGradient id="scanbar-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00f0ff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="scanlines-dark" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#ffffff" fill-opacity="0.035"/>
+    </pattern>
+    <filter id="neon-dark" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#clip-dark)">
+    <!-- Background gradient -->
+    <rect width="960" height="310" fill="url(#sky-dark)"/>
+
+    <!-- Edgerunners segmented cyber sun behind skyline -->
+    <g opacity="0.88">
+      <circle cx="718" cy="142" r="76" fill="url(#sun-dark)"/>
+      <rect x="630" y="136" width="176" height="5" fill="#130f26"/>
+      <rect x="630" y="150" width="176" height="6" fill="#130f26"/>
+      <rect x="630" y="166" width="176" height="7" fill="#130f26"/>
+      <rect x="630" y="184" width="176" height="9" fill="#130f26"/>
+    </g>
+
+    <!-- Diagonal neon rain -->
+    <line x1="460" y1="18" x2="446" y2="78" stroke="#00f0ff" stroke-width="1.2" opacity="0.22"><animate attributeName="opacity" values="0.22;0.04;0.22" dur="1.60s" repeatCount="indefinite"/></line><line x1="540" y1="42" x2="526" y2="116" stroke="#00f0ff" stroke-width="1.2" opacity="0.22"><animate attributeName="opacity" values="0.22;0.04;0.22" dur="2.15s" repeatCount="indefinite"/></line><line x1="625" y1="12" x2="611" y2="78" stroke="#00f0ff" stroke-width="1.2" opacity="0.22"><animate attributeName="opacity" values="0.22;0.04;0.22" dur="2.70s" repeatCount="indefinite"/></line><line x1="705" y1="50" x2="691" y2="106" stroke="#00f0ff" stroke-width="1.2" opacity="0.22"><animate attributeName="opacity" values="0.22;0.04;0.22" dur="1.60s" repeatCount="indefinite"/></line><line x1="780" y1="24" x2="766" y2="96" stroke="#00f0ff" stroke-width="1.2" opacity="0.22"><animate attributeName="opacity" values="0.22;0.04;0.22" dur="2.15s" repeatCount="indefinite"/></line><line x1="860" y1="10" x2="846" y2="74" stroke="#00f0ff" stroke-width="1.2" opacity="0.22"><animate attributeName="opacity" values="0.22;0.04;0.22" dur="2.70s" repeatCount="indefinite"/></line><line x1="920" y1="45" x2="906" y2="97" stroke="#00f0ff" stroke-width="1.2" opacity="0.22"><animate attributeName="opacity" values="0.22;0.04;0.22" dur="1.60s" repeatCount="indefinite"/></line>
+
+    <!-- Night City skyline -->
+    <rect x="420" y="120" width="44" height="155" fill="#0f1021"/><rect x="472" y="88" width="52" height="187" fill="#0f1021"/><rect x="536" y="134" width="38" height="141" fill="#0f1021"/><rect x="586" y="68" width="60" height="207" fill="#0f1021"/><rect x="658" y="110" width="46" height="165" fill="#0f1021"/><rect x="716" y="76" width="58" height="199" fill="#0f1021"/><rect x="786" y="124" width="42" height="151" fill="#0f1021"/><rect x="840" y="92" width="54" height="183" fill="#0f1021"/><rect x="902" y="136" width="48" height="139" fill="#0f1021"/><rect x="390" y="165" width="52" height="110" fill="#15162d"/><rect x="456" y="138" width="44" height="137" fill="#15162d"/><line x1="478" y1="120" x2="478" y2="138" stroke="#ff0055" stroke-width="1.5"/><circle cx="478" cy="119" r="2.2" fill="#ff0055"/><rect x="514" y="150" width="62" height="125" fill="#15162d"/><rect x="596" y="122" width="48" height="153" fill="#15162d"/><line x1="620" y1="104" x2="620" y2="122" stroke="#ff0055" stroke-width="1.5"/><circle cx="620" cy="103" r="2.2" fill="#ff0055"/><rect x="664" y="146" width="56" height="129" fill="#15162d"/><rect x="742" y="116" width="48" height="159" fill="#15162d"/><line x1="766" y1="98" x2="766" y2="116" stroke="#ff0055" stroke-width="1.5"/><circle cx="766" cy="97" r="2.2" fill="#ff0055"/><rect x="806" y="152" width="60" height="123" fill="#15162d"/><rect x="878" y="128" width="62" height="147" fill="#15162d"/><line x1="909" y1="110" x2="909" y2="128" stroke="#ff0055" stroke-width="1.5"/><circle cx="909" cy="109" r="2.2" fill="#ff0055"/><rect x="478" y="108" width="14" height="3" fill="#00f0ff" opacity="0.88"/><rect x="498" y="108" width="10" height="3" fill="#fcee0a" opacity="0.88"/><rect x="478" y="120" width="22" height="3" fill="#ff0055" opacity="0.88"/><rect x="596" y="86" width="18" height="4" fill="#fcee0a" opacity="0.88"/><rect x="620" y="86" width="12" height="4" fill="#00f0ff" opacity="0.88"/><rect x="602" y="102" width="26" height="3" fill="#ff0055" opacity="0.88"/><rect x="728" y="94" width="24" height="4" fill="#00f0ff" opacity="0.88"/><rect x="728" y="108" width="12" height="3" fill="#fcee0a" opacity="0.88"/><rect x="750" y="108" width="14" height="3" fill="#ff0055" opacity="0.88"/><rect x="852" y="110" width="22" height="3" fill="#fcee0a" opacity="0.88"/><rect x="526" y="168" width="18" height="3" fill="#00f0ff" opacity="0.88"/><rect x="550" y="168" width="14" height="3" fill="#fcee0a" opacity="0.88"/><rect x="606" y="142" width="26" height="3" fill="#fcee0a" opacity="0.88"/><rect x="676" y="166" width="20" height="3" fill="#ff0055" opacity="0.88"/><rect x="754" y="138" width="18" height="3" fill="#00f0ff" opacity="0.88"/><rect x="820" y="170" width="26" height="3" fill="#fcee0a" opacity="0.88"/><rect x="892" y="148" width="22" height="3" fill="#00f0ff" opacity="0.88"/><rect x="892" y="160" width="14" height="3" fill="#ff0055" opacity="0.88"/><rect x="588" y="118" width="3" height="28" fill="#ff0055" opacity="0.88"/><rect x="739" y="124" width="3" height="34" fill="#00f0ff" opacity="0.88"/><rect x="875" y="134" width="3" height="24" fill="#fcee0a" opacity="0.88"/>
+
+    <!-- Foreground dark base + cyber floor grid -->
+    <rect x="0" y="248" width="960" height="62" fill="#0a0a14" opacity="0.92"/>
+    <line x1="312.0" y1="248" x2="-120" y2="310" stroke="#00f0ff" stroke-width="1" opacity="0.18"/><line x1="329.9" y1="248" x2="-56" y2="310" stroke="#00f0ff" stroke-width="1" opacity="0.18"/><line x1="347.8" y1="248" x2="8" y2="310" stroke="#00f0ff" stroke-width="1" opacity="0.18"/><line x1="365.8" y1="248" x2="72" y2="310" stroke="#00f0ff" stroke-width="1" opacity="0.18"/><line x1="383.7" y1="248" x2="136" y2="310" stroke="#00f0ff" stroke-width="1" opacity="0.18"/><line x1="401.6" y1="248" x2="200" y2="310" stroke="#00f0ff" stroke-width="1" opacity="0.18"/><line x1="419.5" y1="248" x2="264" y2="310" stroke="#00f0ff" stroke-width="1" opacity="0.18"/><line x1="437.4" y1="248" x2="328" y2="310" stroke="#00f0ff" stroke-width="1" opacity="0.18"/><line x1="455.4" y1="248" x2="392" y2="310" stroke="#00f0ff" stroke-width="1" opacity="0.18"/><line x1="473.3" y1="248" x2="456" y2="310" stroke="#00f0ff" stroke-width="1" opacity="0.18"/><line x1="491.2" y1="248" x2="520" y2="310" stroke="#00f0ff" stroke-width="1" opacity="0.18"/><line x1="509.1" y1="248" x2="584" y2="310" stroke="#00f0ff" stroke-width="1" opacity="0.18"/><line x1="527.0" y1="248" x2="648" y2="310" stroke="#00f0ff" stroke-width="1" opacity="0.18"/><line x1="545.0" y1="248" x2="712" y2="310" stroke="#00f0ff" stroke-width="1" opacity="0.18"/><line x1="562.9" y1="248" x2="776" y2="310" stroke="#00f0ff" stroke-width="1" opacity="0.18"/><line x1="580.8" y1="248" x2="840" y2="310" stroke="#00f0ff" stroke-width="1" opacity="0.18"/><line x1="598.7" y1="248" x2="904" y2="310" stroke="#00f0ff" stroke-width="1" opacity="0.18"/><line x1="616.6" y1="248" x2="968" y2="310" stroke="#00f0ff" stroke-width="1" opacity="0.18"/><line x1="634.6" y1="248" x2="1032" y2="310" stroke="#00f0ff" stroke-width="1" opacity="0.18"/><line x1="652.5" y1="248" x2="1096" y2="310" stroke="#00f0ff" stroke-width="1" opacity="0.18"/><line x1="0" y1="256" x2="960" y2="256" stroke="#00f0ff" stroke-width="1" opacity="0.18"/><line x1="0" y1="266" x2="960" y2="266" stroke="#00f0ff" stroke-width="1" opacity="0.18"/><line x1="0" y1="279" x2="960" y2="279" stroke="#00f0ff" stroke-width="1" opacity="0.18"/><line x1="0" y1="294" x2="960" y2="294" stroke="#00f0ff" stroke-width="1" opacity="0.18"/>
+    <line x1="0" y1="248" x2="960" y2="248" stroke="#ff0055" stroke-width="1.5" opacity="0.65"/>
+
+    <!-- Signature Edgerunners diagonal hazard slash -->
+    <polygon points="0,0 500,0 388,310 0,310" fill="#07070d" opacity="0.9"/>
+    <polygon points="494,0 508,0 396,310 382,310" fill="#fcee0a"/>
+    <polygon points="512,0 518,0 406,310 400,310" fill="#00f0ff"/>
+
+    <!-- Hazard stripes top-left -->
+    <g fill="#fcee0a" opacity="0.9">
+      <polygon points="34,18 46,18 38,30 26,30"/>
+      <polygon points="52,18 64,18 56,30 44,30"/>
+      <polygon points="70,18 82,18 74,30 62,30"/>
+    </g>
+    <text x="94" y="29" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" font-weight="700" letter-spacing="1.8" fill="#8b92b2">NIGHT_CITY // NODE_CO-01</text>
+
+    <!-- Top status pills -->
+    <polygon points="738,16 846,16 846,34 838,40 738,40" fill="#fcee0a"/>
+    <text x="792" y="32" text-anchor="middle" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" font-weight="800" letter-spacing="1" fill="#07070d">LINUX_RICER</text>
+    <polygon points="854,16 942,16 942,34 934,40 854,40" fill="#ff0055"/>
+    <text x="898" y="32" text-anchor="middle" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" font-weight="800" letter-spacing="1" fill="#ffffff">NET_ON</text>
+
+    <!-- Terminal prompt line -->
+    <text x="38" y="76" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#00ff9c">root@emanuup:~#</text>
+    <text x="172" y="76" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e6e8f2">./boot_profile --edgerunners</text>
+    <rect x="411" y="62" width="9" height="16" fill="#00f0ff">
+      <animate attributeName="opacity" values="1;0;1" dur="1.05s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Chromatic aberration glitch title -->
+    <text x="41" y="156" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="76" font-weight="900" letter-spacing="6" fill="#ff0055" opacity="0.72">EMANUUP</text>
+    <text x="35" y="150" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="76" font-weight="900" letter-spacing="6" fill="#00f0ff" opacity="0.78">EMANUUP</text>
+    <text x="38" y="153" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="76" font-weight="900" letter-spacing="6" fill="#fcee0a">EMANUUP</text>
+
+    <!-- Glitch accent bars -->
+    <rect x="38" y="166" width="212" height="4" fill="#fcee0a"/>
+    <rect x="256" y="166" width="68" height="4" fill="#00f0ff"/>
+    <rect x="330" y="166" width="20" height="4" fill="#ff0055"/>
+
+    <!-- Subtitle -->
+    <text x="38" y="198" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#e6e8f2">Emmanuel Martínez · Software Eng.</text>
+    <text x="38" y="220" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8b92b2">CachyOS/Hyprland · Ubuntu/GNOME · IT</text>
+
+    <!-- Bottom-left quote / protocol status -->
+    <rect x="38" y="246" width="322" height="40" fill="#0b0c16" stroke="#00f0ff" stroke-width="1.2" opacity="0.92"/>
+    <rect x="38" y="246" width="5" height="40" fill="#ff0055"/>
+    <circle cx="57" cy="266" r="4" fill="#00ff9c">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="70" y="263" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" font-weight="700" fill="#00f0ff">SIGNAL: STABLE  ·  NODE: ACTIVE</text>
+    <text x="70" y="278" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#8b92b2">la conciencia también es un protocolo</text>
+
+    <!-- Right-side compact neofetch-style HUD card -->
+    <g transform="translate(690, 178)">
+      <polygon points="14,0 246,0 246,102 232,116 0,116 0,14" fill="#0b0c16" fill-opacity="0.92" stroke="#00f0ff" stroke-width="1.4"/>
+      <rect x="14" y="0" width="90" height="3" fill="#fcee0a"/>
+      <text x="16" y="24" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="800" fill="#fcee0a">fastfetch // sys</text>
+      <line x1="16" y1="32" x2="230" y2="32" stroke="#292942" stroke-width="1"/>
+      <text x="16" y="51" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#00f0ff">OS:</text>
+      <text x="64" y="51" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#e6e8f2">CachyOS / Ubuntu</text>
+      <text x="16" y="69" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#00f0ff">WM:</text>
+      <text x="64" y="69" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#e6e8f2">Hyprland / GNOME</text>
+      <text x="16" y="87" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#00f0ff">SH:</text>
+      <text x="64" y="87" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#e6e8f2">bash / linux tty</text>
+      <text x="16" y="105" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#00f0ff">LOC:</text>
+      <text x="64" y="105" font-family="ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#e6e8f2">Colombia [CO]</text>
+    </g>
+
+    <!-- Animated subtle HUD scanner bar -->
+    <rect x="0" y="-40" width="960" height="32" fill="url(#scanbar-dark)" pointer-events="none">
+      <animate attributeName="y" values="-40;350" dur="5.8s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- CRT scanlines -->
+    <rect width="960" height="310" fill="url(#scanlines-dark)" pointer-events="none"/>
+  </g>
+
+  <!-- Outer chamfered border -->
+  <polygon points="28,2 958,2 958,282 932,308 2,308 2,28" fill="none" stroke="#292942" stroke-width="2.5"/>
+  <polyline points="2,50 2,28 28,2 76,2" fill="none" stroke="#fcee0a" stroke-width="3.5"/>
+  <polyline points="884,308 932,308 958,282 958,260" fill="none" stroke="#00f0ff" stroke-width="3.5"/>
+</svg>

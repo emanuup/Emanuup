@@ -1,0 +1,30 @@
+{
+  "title": "CORE RUNTIME & CLI",
+  "_comment": "Valores 0-100 (sin Lua, Java ni React; enfocado en Linux, Terminal y stack activo). Edita y ejecuta scripts/radar.py.",
+  "axes": [
+    {
+      "label": "Linux CLI",
+      "value": 92
+    },
+    {
+      "label": "Python",
+      "value": 88
+    },
+    {
+      "label": "Bash / Shell",
+      "value": 86
+    },
+    {
+      "label": "HTML",
+      "value": 74
+    },
+    {
+      "label": "CSS",
+      "value": 72
+    },
+    {
+      "label": "JavaScript",
+      "value": 70
+    }
+  ]
+}

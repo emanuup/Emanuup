@@ -1,143 +1,129 @@
 <div align="center">
 
-<!-- Badges de contacto arriba de todo -->
-<a href="mailto:emmanuup64@gmail.com"><img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=FF00C8" height="35"/></a>
-<a href="https://linkedin.com/in/emmanuel-martinez-henao-89709b41b/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=00FFF2" height="35"/></a>
-<a href="https://github.com/Emanuup"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00FFF2" height="35"/></a>
-<a href="https://TU-PORTFOLIO.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=FF00C8" height="35"/></a>
+<!-- CYBERPUNK: EDGERUNNERS // LINUX TERMINAL BANNER -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img src="assets/banner-dark.svg" width="960" alt="Banner Cyberpunk Edgerunners de emanuup — Linux Terminal">
+</picture>
 
-<img src="https://raw.githubusercontent.com/Emanuup/Emanuup/main/banner.gif" width="100%"/>
+<br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=00FFF2&center=true&vCenter=true&width=600&lines=root%40emanuup%3A~%24+whoami;Estudiante+de+Ingenier%C3%ADa+de+Software;Linux+%2B+Hyprland+%2F+GNOME+ricer;Aspirante+IT+Support" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=700&amp;size=22&amp;duration=2800&amp;pause=800&amp;color=FCEE0A&amp;center=true&amp;vCenter=true&amp;width=780&amp;lines=root%40emanuup%3A~%23+whoami;Estudiante+de+Ingenier%C3%ADa+de+Software;Linux+%2B+Hyprland+%2F+GNOME+ricer;Aspirante+IT+Support;la+conciencia+tambi%C3%A9n+es+un+protocolo" alt="Prompt animado de terminal">
+
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=emanuup&amp;style=for-the-badge&amp;color=fcee0a&amp;labelColor=0b0b12&amp;label=NODOS+CONECTADOS" alt="Nodos conectados">
 
 </div>
+
+---
+
+## `$ whoami`
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/whoami-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/whoami-light.svg">
+    <img src="assets/whoami-dark.svg" width="960" alt="Terminal Cyberpunk Edgerunners con el perfil whoami de Emmanuel">
+  </picture>
+</p>
 
 <br>
 
 <div align="center">
-<sub>
 
-```
-[conectando a la red...]
-señal estable — nodo activo
-la conciencia también es un protocolo
-```
+## `$ cat tech-stack.yaml`
 
-</sub>
-</div>
-
-<br>
-
-## `~$` about-me.sh
-
-<table>
-<tr>
-<td width="70%">
-
-```bash
-#!/bin/bash
-echo "Estudiante de Ingeniería de Software en Colombia (técnico, 2026)"
-echo "Trabajo entre semana, estudio los fines de semana"
-echo "Actualmente en modo: personalización de escritorio Linux"
-echo "Objetivo: absorber todo lo que se pueda — sin límite de stack"
-echo "Meta a largo plazo: vivir y trabajar en el extranjero"
-```
-
-</td>
-<td width="30%" align="center">
-
-<img src="https://media.tenor.com/A9l6wcduSXsAAAAj/lain-dance.gif" width="130"/> <img src="https://media.tenor.com/dHk-LfzHrtwAAAAi/linux-computer.gif" width="80"/>
-
-</td>
-</tr>
+<table border="1" cellpadding="14" bgcolor="#0b0b12">
+  <thead>
+    <tr>
+      <th colspan="2" align="left"><code>root@emanuup:~# cat tech-stack.yaml</code></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td width="50%" valign="top"><code>├─ 🐧 os_terminal:</code><br><br>
+        <img src="https://skillicons.dev/icons?i=linux&amp;theme=dark" height="48" alt="Linux">
+        <img src="assets/icon-terminal.svg" height="48" alt="Terminal">
+        <img src="https://skillicons.dev/icons?i=bash&amp;theme=dark" height="48" alt="Bash"><br>
+        <sub><code>Linux · Terminal · Bash</code></sub>
+      </td>
+      <td width="50%" valign="top"><code>├─ ⌘ distros_desktops:</code><br><br>
+        <img src="https://skillicons.dev/icons?i=ubuntu,arch&amp;theme=dark" height="48" alt="Ubuntu y Arch/CachyOS">
+        <img src="https://cdn.simpleicons.org/hyprland/00f0ff?viewbox=auto" height="48" alt="Hyprland">
+        <img src="https://cdn.simpleicons.org/gnome/fcee0a?viewbox=auto" height="48" alt="GNOME"><br>
+        <sub><code>Ubuntu · CachyOS · Hyprland · GNOME</code></sub>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top"><code>├─ ✦ languages_core:</code><br><br>
+        <img src="https://skillicons.dev/icons?i=python,js&amp;theme=dark" height="48" alt="Python y JavaScript"><br>
+        <sub><code>Python · JavaScript</code></sub>
+      </td>
+      <td valign="top"><code>╰─ ▣ web_and_tools:</code><br><br>
+        <img src="https://skillicons.dev/icons?i=html,css,git&amp;theme=dark" height="48" alt="HTML, CSS y Git"><br>
+        <sub><code>HTML · CSS · Git</code></sub>
+      </td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <td colspan="2"><code>status: online&nbsp;&nbsp;·&nbsp;&nbsp;shell: bash/tty&nbsp;&nbsp;·&nbsp;&nbsp;wm: hyprland / gnome</code></td>
+    </tr>
+  </tfoot>
 </table>
 
-<br>
-
-## `~$` tech-stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,java,python,lua,bash,react&theme=dark" />
-
 </div>
 
-<br>
+---
 
-## `~$` featured-project
+## `$ ./scan-skills.sh --hud`
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/radar-skills-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/radar-skills-light.svg">
+    <img src="assets/radar-skills-dark.svg" width="440" alt="Radar de habilidades y sistemas de emanuup">
+  </picture>&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/radar-langs-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/radar-langs-light.svg">
+    <img src="assets/radar-langs-dark.svg" width="440" alt="Radar de runtime CLI y lenguajes de emanuup">
+  </picture>
+</p>
+
+<p align="center"><sub><code>signals: system_stack_radar · core_runtime_cli · status: live</code></sub></p>
+
+---
+
+## `$ ls -la ~/repos/`
+
+Mi setup actual corre sobre **Ubuntu + GNOME** personalizado, y en mi laptop mantengo un rice de **CachyOS + Hyprland** totalmente customizado en atajos, animaciones y barras.
 
 <div align="center">
 
-<a href="https://github.com/Emanuup/TU-PROYECTO">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=Emanuup&repo=TU-PROYECTO&theme=dracula&hide_border=true&bg_color=0d1117&title_color=FF00C8&icon_color=00FFF2&text_color=c9d1d9" width="49%"/>
+<a href="https://github.com/emanuup/Copland-EH-dotfiles">
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=emanuup&amp;repo=Copland-EH-dotfiles&amp;hide_border=false&amp;border_color=fcee0a&amp;bg_color=0b0b12&amp;title_color=fcee0a&amp;icon_color=00f0ff&amp;text_color=e6e8f2" width="48%" alt="Copland-EH-dotfiles">
+</a>
+<a href="https://github.com/emanuup/Nuelify">
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=emanuup&amp;repo=Nuelify&amp;hide_border=false&amp;border_color=00f0ff&amp;bg_color=0b0b12&amp;title_color=00f0ff&amp;icon_color=ff0055&amp;text_color=e6e8f2" width="48%" alt="Nuelify">
 </a>
 
 </div>
 
-> Reemplaza `TU-PROYECTO` por el repo que quieras destacar (tu primer proyecto fuerte en JS o Python). Puedes pinear hasta 6 repos así, uno al lado del otro.
-
 <br>
 
-## `~$` portfolio
+## `$ systemctl status github-stats`
 
 <div align="center">
 
-🚧 **Portfolio en construcción** 🚧
-
-<a href="https://TU-PORTFOLIO.vercel.app"><img src="https://img.shields.io/badge/Ver_mi_portfolio-0d1117?style=for-the-badge&logo=firefox&logoColor=00FFF2" height="35"/></a>
-
-</div>
-
-> Cuando tengas el sitio listo, reemplaza el link de arriba (y el badge "Portfolio" del inicio) con tu dominio real. Mientras tanto puedes dejarlo apuntando a un repo tipo `Emanuup/portfolio` o quitarlo hasta que exista.
-
-<br>
-
-## `~$` dotfiles
-
-Mi setup actual corre sobre **Ubuntu + GNOME** personalizado, Tambien estoy haciendo un Rice de **CachyOS + Hyprland** en mi laptop totalmente personalizado en atajos, animaciones, etc y del que estare subiendo los dotfiles para que el que los quiera usar los clone. 
-
-<div align="center">
-
-<a href="https://github.com/Emanuup/dotfiles"><img src="https://img.shields.io/badge/Ver_mis_dotfiles-0d1117?style=for-the-badge&logo=github&logoColor=00FFF2" height="35"/></a>
+<img src="https://github-stats-extended.vercel.app/api?username=emanuup&amp;rank_icon=github&amp;hide_title=true&amp;show_icons=true&amp;include_all_commits=true&amp;bg_color=0b0b12&amp;border_color=fcee0a&amp;title_color=fcee0a&amp;icon_color=00f0ff&amp;text_color=e6e8f2&amp;ring_color=ff0055" alt="Estadísticas de GitHub de emanuup">
 
 </div>
 
 <br>
 
-## `~$` stats
-
-
 <div align="center">
-
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=emanuup&rank_icon=github&hide_title=true&show_icons=true&include_all_commits=true&theme=aura_dark)](https://github-stats-extended.vercel.app/api?username=emanuup&rank_icon=github&hide_title=true&show_icons=true&include_all_commits=true&theme=aura_dark)
-
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/wakatime?username=Emanuup&custom_title=Lenguajes%20de%20programaci%C3%B3n&langs_count=6&display_format=percent&theme=catppuccin_mocha)](https://wakatime.com/@Emanuup)
-
-![Visitantes](https://komarev.com/ghpvc/?username=Emanuup&label=NODOS+CONECTADOS&color=0d1117&style=for-the-badge)
-
+<sub><code>[la señal se desvanece — hasta la próxima conexión] · root@emanuup</code></sub>
 </div>
-
-<br>
-
-## `~$` connect
-
-<div align="center">
-
-<a href="https://github.com/Emanuup"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00FFF2" height="35"/></a>
-<a href="https://reddit.com/r/unixporn"><img src="https://img.shields.io/badge/r%2Funixporn-000000?style=for-the-badge&logo=reddit&logoColor=FF00C8" height="35"/></a>
-<a href="https://discord.com/users/952879307460583474"><img src="https://img.shields.io/badge/Discord-000000?style=for-the-badge&logo=discord&logoColor=00FFF2" height="35"/></a>
-<a href="https://instagram.com/ema_emh"><img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=FF00C8" height="35"/></a>
-
-</div>
-
-<div align="center">
-<sub>
-
-```
-[la señal se desvanece — hasta la próxima conexión]
-```
-
-</sub>
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff00c8,50:00fff2,100:0d1117&height=100&section=footer" width="100%"/>
