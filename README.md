@@ -2,9 +2,9 @@
 
 <!-- MANGA INK // TERMINAL VIM PROFILE BANNER -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img src="assets/banner-dark.svg" width="960" alt="Banner manga monocromático terminal Vim de emanuup">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.v2.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.v2.svg">
+  <img src="assets/banner-dark.v2.svg" width="960" alt="Banner manga monocromático terminal Vim de emanuup">
 </picture>
 
 <br>
@@ -27,9 +27,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/whoami-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/whoami-light.svg">
-    <img src="assets/whoami-dark.svg" width="960" alt="Terminal manga monocromática con el perfil whoami de Emmanuel">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/whoami-dark.v2.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/whoami-light.v2.svg">
+    <img src="assets/whoami-dark.v2.svg" width="960" alt="Terminal manga monocromática con el perfil whoami de Emmanuel">
   </picture>
 </p>
 

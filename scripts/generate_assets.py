@@ -210,7 +210,7 @@ def main():
     ASSETS.mkdir(parents=True, exist_ok=True)
     for theme in ("dark", "light"):
         art_uri = load_art_data_uri(theme=theme, size=400)
-        out = ASSETS / f"whoami-{theme}.svg"
+        out = ASSETS / f"whoami-{theme}.v2.svg"
         out.write_text(whoami_svg(theme, art_uri), encoding="utf-8")
         print(f"wrote {out.relative_to(ROOT)} ({out.stat().st_size:,} bytes)")
     icon_out = ASSETS / "icon-terminal.svg"

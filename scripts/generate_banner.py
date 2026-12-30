@@ -406,7 +406,7 @@ def main() -> None:
             for fname, _, _ in SEQUENCE
         ]
         svg = render_svg(theme, clouds)
-        out = ASSETS / f"banner-{theme}.svg"
+        out = ASSETS / f"banner-{theme}.v2.svg"
         out.write_text(svg, encoding="utf-8")
         print(f"wrote {out.relative_to(ROOT)} ({len(svg):,} bytes, {N_POINTS} particles × {len(SEQUENCE)} icons)")
 
