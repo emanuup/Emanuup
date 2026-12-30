@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-label="Terminal">
   <title>Terminal</title>
-  <rect x="1" y="1" width="46" height="46" rx="11" fill="#242938" stroke="#30363d" stroke-width="1"/>
-  <path d="M13 17 L22 24 L13 31" fill="none" stroke="#7ee787" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-  <line x1="25" y1="31" x2="35" y2="31" stroke="#79c0ff" stroke-width="3.2" stroke-linecap="round"/>
+  <rect x="4" y="4" width="42" height="42" rx="5" fill="#e8e8e8" opacity="0.22"/>
+  <rect x="2" y="2" width="42" height="42" rx="5" fill="#0b0b0b" stroke="#ebebeb" stroke-width="1.8"/>
+  <path d="M12 16 L21 23 L12 30" fill="none" stroke="#f5f5f5" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="24" y1="30" x2="34" y2="30" stroke="#f5f5f5" stroke-width="3.2" stroke-linecap="round"/>
 </svg>

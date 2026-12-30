@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-generate_banner.py - Genera los banners animados estilo terminal Vim limpia
-(VISUAL.MAP con nube de partículas punteada + editor vim profile.yml).
+generate_banner.py - Genera los banners animados estilo manga monocromático
+en tinta y trama halftone + terminal Vim (VISUAL.MAP 1-bit + vim profile.yml).
 
 Requisitos locales:
   - Python 3 (solo stdlib)
@@ -30,17 +30,17 @@ TRANS_SEC = 1.0
 STEP_SEC = HOLD_SEC + TRANS_SEC
 SEED = 2026
 
-# Secuencia de iconos (archivo, etiqueta, color_key)
+# Secuencia de iconos (archivo, etiqueta, tono monocromático)
 SEQUENCE = [
-    ("linux.svg", "linux", "primary"),
-    ("terminal.svg", "terminal", "green"),
-    ("hyprland.svg", "hyprland", "blue"),
-    ("arch.svg", "arch / cachyos", "blue"),
-    ("python.svg", "python", "accent"),
-    ("bash.svg", "bash / shell", "green"),
+    ("linux.svg", "linux", "ink1"),
+    ("terminal.svg", "terminal", "ink2"),
+    ("hyprland.svg", "hyprland", "ink1"),
+    ("arch.svg", "arch / cachyos", "ink2"),
+    ("python.svg", "python", "ink1"),
+    ("bash.svg", "bash / shell", "ink2"),
 ]
 
-# Contenido YAML del editor vim profile.yml
+# Contenido YAML del editor vim profile.yml (exactamente la misma información)
 YAML_ROWS = [
     (0, "profile", ""),
     (1, "subject", "Emmanuel Martínez"),
@@ -63,55 +63,55 @@ YAML_ROWS = [
 
 THEMES = {
     "dark": {
-        "bg": "#0d1117",
-        "panel": "#101622",
-        "panel2": "#131a29",
-        "bar": "#0f141f",
-        "line": "#253147",
-        "tick": "#50617f",
-        "muted": "#7d899f",
-        "text": "#e6edf3",
-        "section": "#a5b4fc",
-        "key": "#79c0ff",
-        "badge_bg": "#1d2638",
-        "badge_border": "#445470",
-        "badge_fg": "#a5b4fc",
-        "normal_bg": "#7ee787",
-        "normal_fg": "#0d1117",
-        "dot_r": "#ff6b6b",
-        "dot_y": "#f2cc60",
-        "dot_g": "#56d364",
+        "bg": "#060606",
+        "panel": "#0b0b0b",
+        "panel2": "#0e0e0e",
+        "bar": "#131313",
+        "border": "#e8e8e8",
+        "line": "#323232",
+        "tick": "#bcbcbc",
+        "muted": "#8a8a8a",
+        "text": "#f2f2f2",
+        "section": "#ffffff",
+        "key": "#c7c7c7",
+        "badge_bg": "#f2f2f2",
+        "badge_fg": "#080808",
+        "normal_bg": "#f2f2f2",
+        "normal_fg": "#080808",
+        "tone": "#ffffff",
+        "tone_op": "0.065",
+        "doodle": "#d8d8d8",
+        "shadow": "#ffffff",
+        "shadow_op": "0.14",
         "colors": {
-            "primary": "#a5b4fc",
-            "blue": "#79c0ff",
-            "green": "#7ee787",
-            "accent": "#d2a8ff",
+            "ink1": "#ffffff",
+            "ink2": "#d4d4d4",
         },
     },
     "light": {
-        "bg": "#f6f8fa",
-        "panel": "#ffffff",
-        "panel2": "#f8fafc",
-        "bar": "#eef2f6",
-        "line": "#d0d7de",
-        "tick": "#8c959f",
-        "muted": "#57606a",
-        "text": "#24292f",
-        "section": "#6639ba",
-        "key": "#0969da",
-        "badge_bg": "#eaeef2",
-        "badge_border": "#afb8c1",
-        "badge_fg": "#6639ba",
-        "normal_bg": "#1a7f37",
-        "normal_fg": "#ffffff",
-        "dot_r": "#cf222e",
-        "dot_y": "#bf8700",
-        "dot_g": "#1a7f37",
+        "bg": "#fbfaf6",
+        "panel": "#f4f2ec",
+        "panel2": "#fdfcf9",
+        "bar": "#eceae2",
+        "border": "#121212",
+        "line": "#bdbab0",
+        "tick": "#3a3a3a",
+        "muted": "#66645e",
+        "text": "#141414",
+        "section": "#000000",
+        "key": "#424242",
+        "badge_bg": "#121212",
+        "badge_fg": "#fbfaf6",
+        "normal_bg": "#121212",
+        "normal_fg": "#fbfaf6",
+        "tone": "#000000",
+        "tone_op": "0.06",
+        "doodle": "#262626",
+        "shadow": "#000000",
+        "shadow_op": "0.16",
         "colors": {
-            "primary": "#6639ba",
-            "blue": "#0969da",
-            "green": "#1a7f37",
-            "accent": "#8250df",
+            "ink1": "#0d0d0d",
+            "ink2": "#383838",
         },
     },
 }
@@ -173,8 +173,7 @@ def sample_points(svg_path: Path, n: int, rng: random.Random) -> list[tuple[floa
     cx_raw = (minx + maxx) / 2
     cy_raw = (miny + maxy) / 2
 
-    # Centrado en el panel VISUAL.MAP (x=34..452, y=88..560)
-    dst_cx, dst_cy, dst_size = 243.0, 324.0, 266.0
+    dst_cx, dst_cy, dst_size = 243.0, 326.0, 260.0
     scale = dst_size / span
 
     chosen = [rng.choice(dark) for _ in range(n)] if len(dark) < n else rng.sample(dark, n)
@@ -219,30 +218,70 @@ def render_svg(theme: str, clouds: list[list[tuple[float, float]]]) -> str:
     parts: list[str] = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" '
         f'viewBox="0 0 {W} {H}" role="img" aria-labelledby="title desc">',
-        '<title id="title">emanuup — vim profile.yml</title>',
-        '<desc id="desc">Terminal estilo Vim limpia con nube de partículas animada que cambia entre Linux, Terminal, Hyprland, Arch/CachyOS, Python y Bash.</desc>',
-        # Outer clean rounded terminal window
-        f'<rect width="{W}" height="{H}" rx="14" fill="{t["panel"]}" stroke="{t["line"]}" stroke-width="1.5"/>',
-        # Window title bar
-        f'<circle cx="42" cy="40" r="6" fill="{t["dot_r"]}"/>',
-        f'<circle cx="64" cy="40" r="6" fill="{t["dot_y"]}"/>',
-        f'<circle cx="86" cy="40" r="6" fill="{t["dot_g"]}"/>',
-        f'<text x="{W / 2:.0f}" y="45" text-anchor="middle" font-family="{FONT}" font-size="14" '
-        f'fill="{t["muted"]}">vim profile.yml</text>',
-        f'<line x1="20" y1="68" x2="{W - 20}" y2="68" stroke="{t["line"]}" stroke-width="1"/>',
-        # Left panel: VISUAL.MAP (rounded card + subtle 4 corner ticks)
-        f'<rect x="34" y="88" width="418" height="476" rx="8" fill="{t["bg"]}" stroke="{t["line"]}" stroke-width="1.2"/>',
-        f'<text x="52" y="114" font-family="{FONT}" font-size="12" font-weight="700" '
-        f'letter-spacing="0.8" fill="{t["section"]}">VISUAL.MAP</text>',
-        f'<text x="434" y="114" text-anchor="end" font-family="{FONT}" font-size="11" '
+        '<title id="title">emanuup — vim profile.yml (manga ink)</title>',
+        '<desc id="desc">Terminal estilo manga monocromático en tinta y trama halftone con nube de partículas 1-bit y vim profile.yml.</desc>',
+        "<defs>",
+        # Hand-drawn manga ink edge filter (applied ONLY to borders & doodles, never text)
+        f'<filter id="ink-{theme}" x="-3%" y="-3%" width="106%" height="106%">'
+        f'<feTurbulence type="fractalNoise" baseFrequency="0.032" numOctaves="2" seed="7" result="n"/>'
+        f'<feDisplacementMap in="SourceGraphic" in2="n" scale="1.6" xChannelSelector="R" yChannelSelector="G"/>'
+        f"</filter>",
+        # Classic manga screentone halftone dot pattern
+        f'<pattern id="tone-{theme}" width="6" height="6" patternUnits="userSpaceOnUse">'
+        f'<circle cx="1.5" cy="1.5" r="0.95" fill="{t["tone"]}" fill-opacity="{t["tone_op"]}"/>'
+        f'<circle cx="4.5" cy="4.5" r="0.95" fill="{t["tone"]}" fill-opacity="{t["tone_op"]}"/>'
+        f"</pattern>",
+        # Fine diagonal crosshatch ink strip
+        f'<pattern id="hatch-{theme}" width="8" height="8" patternUnits="userSpaceOnUse">'
+        f'<path d="M-2,2 l4,-4 M0,8 l8,-8 M6,10 l4,-4" stroke="{t["tone"]}" stroke-opacity="0.09" stroke-width="1"/>'
+        f"</pattern>",
+        "</defs>",
+        # Outer manga page frame + subtle ink drop offset
+        f'<rect x="8" y="8" width="{W - 12}" height="{H - 12}" rx="6" fill="{t["shadow"]}" fill-opacity="{t["shadow_op"]}"/>',
+        f'<rect x="3" y="3" width="{W - 10}" height="{H - 10}" rx="6" fill="{t["panel"]}"/>',
+        f'<rect x="3" y="3" width="{W - 10}" height="62" rx="6" fill="url(#tone-{theme})"/>',
+        f'<rect x="3" y="3" width="{W - 10}" height="{H - 10}" rx="6" fill="none" stroke="{t["border"]}" stroke-width="2.2" filter="url(#ink-{theme})"/>',
+        # Monochrome manga window controls (filled, halftone, hollow)
+        f'<circle cx="38" cy="36" r="5.5" fill="{t["border"]}"/>',
+        f'<circle cx="58" cy="36" r="5.5" fill="{t["muted"]}" stroke="{t["border"]}" stroke-width="1.2"/>',
+        f'<circle cx="78" cy="36" r="5.5" fill="none" stroke="{t["border"]}" stroke-width="1.6"/>',
+        f'<text x="{W / 2:.0f}" y="41" text-anchor="middle" font-family="{FONT}" font-size="14" '
+        f'font-weight="700" letter-spacing="1" fill="{t["text"]}">vim profile.yml</text>',
+        # Small manga page/chapter stamp on top right
+        f'<text x="{W - 34}" y="40" text-anchor="end" font-family="{FONT}" font-size="11" '
+        f'letter-spacing="1.2" fill="{t["muted"]}">VOL.01 // 1-BIT INK</text>',
+        f'<line x1="20" y1="65" x2="{W - 24}" y2="65" stroke="{t["border"]}" stroke-width="1.6" filter="url(#ink-{theme})"/>',
+        # LEFT MANGA PANEL: VISUAL.MAP
+        f'<rect x="38" y="92" width="414" height="474" rx="4" fill="{t["shadow"]}" fill-opacity="{t["shadow_op"]}"/>',
+        f'<rect x="34" y="88" width="414" height="474" rx="4" fill="{t["bg"]}"/>',
+        f'<rect x="34" y="88" width="414" height="38" fill="url(#hatch-{theme})"/>',
+        f'<rect x="34" y="88" width="414" height="474" rx="4" fill="none" stroke="{t["border"]}" stroke-width="2" filter="url(#ink-{theme})"/>',
+        f'<text x="52" y="112" font-family="{FONT}" font-size="12" font-weight="800" '
+        f'letter-spacing="1.2" fill="{t["section"]}">VISUAL.MAP</text>',
+        f'<text x="430" y="112" text-anchor="end" font-family="{FONT}" font-size="10.5" '
         f'fill="{t["muted"]}">150×150 / 1-BIT</text>',
-        f'<line x1="48" y1="126" x2="438" y2="126" stroke="{t["line"]}" stroke-width="1"/>',
-        # 4 minimalist viewfinder corner ticks
-        f'<path d="M52 158 V142 H68" fill="none" stroke="{t["tick"]}" stroke-width="1.3"/>',
-        f'<path d="M418 142 H434 V158" fill="none" stroke="{t["tick"]}" stroke-width="1.3"/>',
-        f'<path d="M52 504 V520 H68" fill="none" stroke="{t["tick"]}" stroke-width="1.3"/>',
-        f'<path d="M418 520 H434 V504" fill="none" stroke="{t["tick"]}" stroke-width="1.3"/>',
-        # Delicate stippled particle morph cloud (no heavy glow)
+        f'<line x1="34" y1="126" x2="448" y2="126" stroke="{t["border"]}" stroke-width="1.4" filter="url(#ink-{theme})"/>',
+        # Sketchy corner viewfinder ticks
+        f'<g stroke="{t["tick"]}" stroke-width="1.5" fill="none" filter="url(#ink-{theme})">'
+        f'<path d="M52 158 V142 H68"/>'
+        f'<path d="M414 142 H430 V158"/>'
+        f'<path d="M52 504 V520 H68"/>'
+        f'<path d="M414 520 H430 V504"/>'
+        f"</g>",
+        # Subtle Tsukumizu-inspired hand-drawn corner doodles (tiny stars + little fish outline)
+        f'<g stroke="{t["doodle"]}" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.52" filter="url(#ink-{theme})">'
+        # Tiny hand-drawn 5-point star (top-left inside canvas)
+        f'<path d="M78 166 L81 175 L90 175 L83 180 L86 189 L78 184 L70 189 L73 180 L66 175 L75 175 Z" stroke-width="1.3"/>'
+        # Tiny sparkle (top-right inside canvas)
+        f'<path d="M402 166 L402 180 M395 173 L409 173 M397 168 L407 178 M407 168 L397 178" stroke-width="1.1"/>'
+        f'<circle cx="384" cy="184" r="1.8" fill="{t["doodle"]}"/>'
+        # Minimalist doodle fish (bottom-left inside canvas, inspired by Pinterest top-left pin)
+        f'<path d="M74 494 C84 484, 102 484, 112 494 C102 504, 84 504, 74 494 Z M112 494 L122 486 L121 502 Z" stroke-width="1.35"/>'
+        f'<circle cx="83" cy="493" r="1.4" fill="{t["doodle"]}"/>'
+        f'<circle cx="64" cy="488" r="2.1" stroke-width="1.1"/>'
+        f'<circle cx="58" cy="481" r="1.3" stroke-width="1"/>'
+        f"</g>",
+        # 1-bit stippled particle morph cloud
         "<g>",
     ]
 
@@ -260,9 +299,9 @@ def render_svg(theme: str, clouds: list[list[tuple[float, float]]]) -> str:
         cys.append(fmt(p0y))
         fills.append(icon_colors[0])
 
-        rad = 1.45 if (i % 6 == 0) else 1.15
+        rad = 1.55 if (i % 5 == 0) else 1.2
         parts.append(
-            f'<circle cx="{cxs[0]}" cy="{cys[0]}" r="{rad:.2f}" fill="{fills[0]}" opacity="0.9">'
+            f'<circle cx="{cxs[0]}" cy="{cys[0]}" r="{rad:.2f}" fill="{fills[0]}" opacity="0.95">'
             f'<animate attributeName="cx" values="{";".join(cxs)}" keyTimes="{kt}" '
             f'calcMode="spline" keySplines="{sp}" dur="{total_dur:.1f}s" repeatCount="indefinite"/>'
             f'<animate attributeName="cy" values="{";".join(cys)}" keyTimes="{kt}" '
@@ -276,7 +315,7 @@ def render_svg(theme: str, clouds: list[list[tuple[float, float]]]) -> str:
 
     # Bottom telemetry inside VISUAL.MAP
     parts.append(
-        f'<text x="52" y="548" font-family="{FONT}" font-size="10.5" fill="{t["muted"]}">'
+        f'<text x="52" y="546" font-family="{FONT}" font-size="10.5" fill="{t["muted"]}">'
         f'PTS {N_POINTS:05d} · FS/SERPENTINE</text>'
     )
     for s_idx, (_, label, ckey) in enumerate(SEQUENCE):
@@ -290,77 +329,83 @@ def render_svg(theme: str, clouds: list[list[tuple[float, float]]]) -> str:
         else:
             init_op, op_vals, op_kt = "0", "0;0;1;1;0;0", f"0;{t0:.4f};{t1:.4f};{t2:.4f};{t3:.4f};1"
         parts.append(
-            f'<text x="434" y="548" text-anchor="end" font-family="{FONT}" font-size="10.5" '
-            f'font-weight="600" fill="{col}" opacity="{init_op}">'
-            f'{html.escape(label)}'
+            f'<text x="430" y="546" text-anchor="end" font-family="{FONT}" font-size="11" '
+            f'font-weight="700" fill="{col}" opacity="{init_op}">'
+            f'[{html.escape(label)}]'
             f'<animate attributeName="opacity" values="{op_vals}" keyTimes="{op_kt}" '
             f'dur="{total_dur:.1f}s" repeatCount="indefinite"/>'
             f"</text>"
         )
 
-    # Right panel: clean Vim YAML editor
+    # RIGHT MANGA PANEL: Vim YAML editor
     parts.extend(
         [
-            f'<rect x="474" y="88" width="672" height="476" rx="8" fill="{t["panel2"]}" stroke="{t["line"]}" stroke-width="1.2"/>',
-            f'<line x1="474" y1="126" x2="1146" y2="126" stroke="{t["line"]}" stroke-width="1"/>',
-            f'<text x="494" y="112" font-family="{FONT}" font-size="13.5" font-weight="700" fill="{t["section"]}">profile.yml</text>',
+            f'<rect x="476" y="92" width="670" height="474" rx="4" fill="{t["shadow"]}" fill-opacity="{t["shadow_op"]}"/>',
+            f'<rect x="472" y="88" width="670" height="474" rx="4" fill="{t["panel2"]}"/>',
+            f'<rect x="472" y="88" width="670" height="38" fill="url(#tone-{theme})"/>',
+            f'<rect x="472" y="88" width="670" height="474" rx="4" fill="none" stroke="{t["border"]}" stroke-width="2" filter="url(#ink-{theme})"/>',
+            f'<line x1="472" y1="126" x2="1142" y2="126" stroke="{t["border"]}" stroke-width="1.4" filter="url(#ink-{theme})"/>',
+            f'<text x="492" y="112" font-family="{FONT}" font-size="13.5" font-weight="800" fill="{t["section"]}">profile.yml</text>',
             f'<text x="594" y="112" font-family="{FONT}" font-size="11.5" fill="{t["muted"]}">[YAML]</text>',
-            # Rounded @emanuup pill badge
-            f'<rect x="1006" y="95" width="122" height="24" rx="12" fill="{t["badge_bg"]}" stroke="{t["badge_border"]}" stroke-width="1"/>',
-            f'<text x="1067" y="111" text-anchor="middle" font-family="{FONT}" font-size="12.5" '
-            f'font-weight="700" fill="{t["badge_fg"]}">@emanuup</text>',
+            # Inverted manga stamp @emanuup
+            f'<rect x="1010" y="95" width="114" height="24" rx="3" fill="{t["badge_bg"]}"/>',
+            f'<text x="1067" y="111.5" text-anchor="middle" font-family="{FONT}" font-size="12" '
+            f'font-weight="800" fill="{t["badge_fg"]}">@emanuup</text>',
+            # Subtle vertical gutter rule for line numbers
+            f'<line x1="518" y1="126" x2="518" y2="526" stroke="{t["line"]}" stroke-width="1" stroke-dasharray="3 3"/>',
         ]
     )
 
     row_y = 156.0
-    row_step = 21.0
+    row_step = 21.2
     for idx, (indent, key, value) in enumerate(YAML_ROWS, 1):
         line_num = f"{idx:2d}"
         if indent == 0 and value == "":
-            content = f'<tspan fill="{t["section"]}" font-weight="700">{html.escape(key)}:</tspan>'
-            text_x = 528.0
+            content = f'<tspan fill="{t["section"]}" font-weight="800" text-decoration="underline">{html.escape(key)}:</tspan>'
+            text_x = 532.0
         elif indent == 0:
             content = (
-                f'<tspan fill="{t["section"]}" font-weight="700">{html.escape(key)}:</tspan>'
-                f'<tspan dx="8" fill="{t["colors"]["green"]}">{html.escape(value)}</tspan>'
+                f'<tspan fill="{t["section"]}" font-weight="800">{html.escape(key)}:</tspan>'
+                f'<tspan dx="8" fill="{t["text"]}" font-weight="700">{html.escape(value)}</tspan>'
             )
-            text_x = 528.0
+            text_x = 532.0
         else:
             content = (
-                f'<tspan fill="{t["key"]}" font-weight="600">{html.escape(key)}:</tspan>'
+                f'<tspan fill="{t["key"]}" font-weight="700">{html.escape(key)}:</tspan>'
                 f'<tspan dx="8" fill="{t["text"]}">{html.escape(value)}</tspan>'
             )
-            text_x = 550.0
+            text_x = 552.0
 
         parts.extend(
             [
-                f'<text x="508" y="{fmt(row_y)}" text-anchor="end" font-family="{FONT}" '
-                f'font-size="13" fill="{t["muted"]}" opacity="0.55">{line_num}</text>',
+                f'<text x="506" y="{fmt(row_y)}" text-anchor="end" font-family="{FONT}" '
+                f'font-size="12.5" fill="{t["muted"]}">{line_num}</text>',
                 f'<text x="{fmt(text_x)}" y="{fmt(row_y)}" font-family="{FONT}" font-size="13.5">{content}</text>',
             ]
         )
         row_y += row_step
 
-    # Subtle blinking cursor
+    # Blinking monochrome block cursor
     last_y = 156.0 + (len(YAML_ROWS) - 1) * row_step
     parts.append(
-        f'<rect x="912" y="{fmt(last_y - 12)}" width="7.5" height="15" rx="1" fill="{t["colors"]["green"]}">'
-        f'<animate attributeName="opacity" values="1;0;1" dur="1.15s" repeatCount="indefinite"/>'
+        f'<rect x="918" y="{fmt(last_y - 12)}" width="8" height="15" fill="{t["border"]}">'
+        f'<animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>'
         f"</rect>"
     )
 
-    # Clean rounded Vim status line at bottom
+    # Bottom Vim status line in manga inverted ink style
     total_lines = len(YAML_ROWS)
     parts.extend(
         [
-            f'<line x1="474" y1="528" x2="1146" y2="528" stroke="{t["line"]}" stroke-width="1"/>',
-            f'<path d="M475 529 H1145 V556 A7 7 0 0 1 1138 563 H482 A7 7 0 0 1 475 556 Z" fill="{t["bar"]}"/>',
-            f'<rect x="486" y="536" width="72" height="20" rx="4" fill="{t["normal_bg"]}"/>',
-            f'<text x="522" y="550" text-anchor="middle" font-family="{FONT}" font-size="11" '
-            f'font-weight="700" fill="{t["normal_fg"]}">NORMAL</text>',
-            f'<text x="572" y="550" font-family="{FONT}" font-size="12" font-weight="600" fill="{t["text"]}">profile.yml</text>',
-            f'<text x="720" y="550" font-family="{FONT}" font-size="11.5" fill="{t["muted"]}">[utf-8]</text>',
-            f'<text x="1132" y="550" text-anchor="end" font-family="{FONT}" font-size="11.5" '
+            f'<line x1="472" y1="526" x2="1142" y2="526" stroke="{t["border"]}" stroke-width="1.4" filter="url(#ink-{theme})"/>',
+            f'<rect x="473" y="527" width="668" height="34" fill="{t["bar"]}"/>',
+            f'<rect x="473" y="527" width="668" height="34" fill="url(#tone-{theme})"/>',
+            f'<rect x="486" y="534" width="74" height="21" rx="2" fill="{t["normal_bg"]}"/>',
+            f'<text x="523" y="548.5" text-anchor="middle" font-family="{FONT}" font-size="11" '
+            f'font-weight="800" letter-spacing="0.8" fill="{t["normal_fg"]}">NORMAL</text>',
+            f'<text x="574" y="548.5" font-family="{FONT}" font-size="12" font-weight="700" fill="{t["text"]}">profile.yml</text>',
+            f'<text x="720" y="548.5" font-family="{FONT}" font-size="11" fill="{t["muted"]}">[utf-8 · manga-1bit]</text>',
+            f'<text x="1128" y="548.5" text-anchor="end" font-family="{FONT}" font-size="11" '
             f'fill="{t["muted"]}">{total_lines}L · 100%  {total_lines}:1</text>',
             "</svg>",
         ]
