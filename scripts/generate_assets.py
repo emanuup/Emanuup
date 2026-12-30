@@ -19,45 +19,46 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "assets"
-PENGUIN = ASSETS / "source" / "penguin-manga.jpg"
+ART = ASSETS / "source" / "cat-sketch.jpg"
 FONT = "ui-monospace,'JetBrains Mono','Fira Code',SFMono-Regular,Menlo,Consolas,monospace"
 
 
-def load_penguin_data_uri(size: int = 400) -> str:
-    """Devuelve penguin-manga.jpg optimizado como data URI base64."""
-    if not PENGUIN.exists():
-        raise FileNotFoundError(f"No se encontró la imagen: {PENGUIN}")
+def load_art_data_uri(theme: str, size: int = 400) -> str:
+    """Devuelve cat-sketch.jpg optimizado como data URI base64 (invertido en light)."""
+    if not ART.exists():
+        raise FileNotFoundError(f"No se encontró la imagen: {ART}")
     with tempfile.TemporaryDirectory() as td:
-        out = Path(td) / "penguin.jpg"
+        out = Path(td) / f"art-{theme}.jpg"
+        cmd = [
+            "magick",
+            str(ART),
+            "-resize",
+            f"{size}x{size}^",
+            "-gravity",
+            "center",
+            "-extent",
+            f"{size}x{size}",
+            "-colorspace",
+            "Gray",
+        ]
+        if theme == "light":
+            cmd.append("-negate")
+        cmd.extend(["-quality", "85", str(out)])
         try:
             subprocess.run(
-                [
-                    "magick",
-                    str(PENGUIN),
-                    "-resize",
-                    f"{size}x{size}^",
-                    "-gravity",
-                    "center",
-                    "-extent",
-                    f"{size}x{size}",
-                    "-colorspace",
-                    "Gray",
-                    "-quality",
-                    "82",
-                    str(out),
-                ],
+                cmd,
                 check=True,
                 stdout=subprocess.DEVNULL,
                 stderr=subprocess.DEVNULL,
             )
             raw = out.read_bytes()
         except (FileNotFoundError, subprocess.CalledProcessError):
-            raw = PENGUIN.read_bytes()
+            raw = ART.read_bytes()
     b64 = base64.b64encode(raw).decode("ascii")
     return f"data:image/jpeg;base64,{b64}"
 
 
-def whoami_svg(theme: str, penguin_uri: str) -> str:
+def whoami_svg(theme: str, art_uri: str) -> str:
     if theme == "dark":
         c = {
             "bg": "#080808",
@@ -167,7 +168,7 @@ def whoami_svg(theme: str, penguin_uri: str) -> str:
   </text>
   <text x="48" y="321" font-family="{FONT}" font-size="13.5">
     <tspan fill="{c['folder']}" font-weight="800">core-stack/</tspan>
-    <tspan dx="18" fill="{c['text']}">Linux · Terminal · Bash · Python · Web</tspan>
+    <tspan dx="18" fill="{c['text']}">Linux · Terminal · Bash · Python · Web · AWS</tspan>
   </text>
   <text x="48" y="346" font-family="{FONT}" font-size="13.5">
     <tspan fill="{c['folder']}" font-weight="800">target-role/</tspan>
@@ -187,8 +188,8 @@ def whoami_svg(theme: str, penguin_uri: str) -> str:
   </circle>
   <line x1="650" y1="118" x2="930" y2="118" stroke="{c['border']}" stroke-width="1.3" filter="url(#wink-{theme})"/>
 
-  <!-- Embedded monochrome halftone manga penguin illustration -->
-  <image href="{penguin_uri}" x="687" y="132" width="208" height="208" preserveAspectRatio="xMidYMid slice" clip-path="url(#penguin-clip-{theme})"/>
+  <!-- Embedded monochrome sketch cat illustration -->
+  <image href="{art_uri}" x="687" y="132" width="208" height="208" preserveAspectRatio="xMidYMid slice" clip-path="url(#penguin-clip-{theme})"/>
   <rect x="687" y="132" width="208" height="208" rx="4" fill="none" stroke="{c['border']}" stroke-width="2" filter="url(#wink-{theme})"/>
 
   <text x="791" y="365" text-anchor="middle" fill="{c['muted']}" font-family="{FONT}" font-size="12">status: aprendiendo siempre</text>
@@ -210,10 +211,10 @@ def terminal_icon_svg() -> str:
 
 def main():
     ASSETS.mkdir(parents=True, exist_ok=True)
-    penguin_uri = load_penguin_data_uri(size=400)
     for theme in ("dark", "light"):
+        art_uri = load_art_data_uri(theme=theme, size=400)
         out = ASSETS / f"whoami-{theme}.svg"
-        out.write_text(whoami_svg(theme, penguin_uri), encoding="utf-8")
+        out.write_text(whoami_svg(theme, art_uri), encoding="utf-8")
         print(f"wrote {out.relative_to(ROOT)} ({out.stat().st_size:,} bytes)")
     icon_out = ASSETS / "icon-terminal.svg"
     icon_out.write_text(terminal_icon_svg(), encoding="utf-8")

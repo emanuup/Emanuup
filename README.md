@@ -70,11 +70,12 @@
         <img src="assets/icon-js.svg" height="44" alt="JavaScript"><br>
         <sub><code>Python · JavaScript</code></sub>
       </td>
-      <td valign="top"><code>╰─ ▣ web_and_tools:</code><br><br>
+      <td valign="top"><code>╰─ ▣ web_cloud_tools:</code><br><br>
         <img src="assets/icon-html.svg" height="44" alt="HTML">
         <img src="assets/icon-css.svg" height="44" alt="CSS">
-        <img src="assets/icon-git.svg" height="44" alt="Git"><br>
-        <sub><code>HTML · CSS · Git</code></sub>
+        <img src="assets/icon-git.svg" height="44" alt="Git">
+        <img src="assets/icon-aws.svg" height="44" alt="AWS"><br>
+        <sub><code>HTML · CSS · Git · AWS</code></sub>
       </td>
     </tr>
   </tbody>

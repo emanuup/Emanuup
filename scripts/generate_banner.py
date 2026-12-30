@@ -56,7 +56,7 @@ YAML_ROWS = [
     (0, "stack", ""),
     (1, "core", "Linux · Terminal · Bash"),
     (1, "languages", "Python · JavaScript"),
-    (1, "web_tools", "HTML · CSS · Git"),
+    (1, "web_cloud", "HTML · CSS · Git · AWS"),
     (1, "dotfiles", "emanuup/Copland-EH-dotfiles"),
     (0, "status", "conectado · señal estable — nodo activo"),
 ]
