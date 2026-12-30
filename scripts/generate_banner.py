@@ -268,19 +268,6 @@ def render_svg(theme: str, clouds: list[list[tuple[float, float]]]) -> str:
         f'<path d="M52 504 V520 H68"/>'
         f'<path d="M414 520 H430 V504"/>'
         f"</g>",
-        # Subtle Tsukumizu-inspired hand-drawn corner doodles (tiny stars + little fish outline)
-        f'<g stroke="{t["doodle"]}" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.52" filter="url(#ink-{theme})">'
-        # Tiny hand-drawn 5-point star (top-left inside canvas)
-        f'<path d="M78 166 L81 175 L90 175 L83 180 L86 189 L78 184 L70 189 L73 180 L66 175 L75 175 Z" stroke-width="1.3"/>'
-        # Tiny sparkle (top-right inside canvas)
-        f'<path d="M402 166 L402 180 M395 173 L409 173 M397 168 L407 178 M407 168 L397 178" stroke-width="1.1"/>'
-        f'<circle cx="384" cy="184" r="1.8" fill="{t["doodle"]}"/>'
-        # Minimalist doodle fish (bottom-left inside canvas, inspired by Pinterest top-left pin)
-        f'<path d="M74 494 C84 484, 102 484, 112 494 C102 504, 84 504, 74 494 Z M112 494 L122 486 L121 502 Z" stroke-width="1.35"/>'
-        f'<circle cx="83" cy="493" r="1.4" fill="{t["doodle"]}"/>'
-        f'<circle cx="64" cy="488" r="2.1" stroke-width="1.1"/>'
-        f'<circle cx="58" cy="481" r="1.3" stroke-width="1"/>'
-        f"</g>",
         # 1-bit stippled particle morph cloud
         "<g>",
     ]
