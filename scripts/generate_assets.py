@@ -183,9 +183,6 @@ def whoami_svg(theme: str, art_uri: str) -> str:
   <rect x="650" y="78" width="280" height="302" rx="4" fill="none" stroke="{c['border']}" stroke-width="1.9" filter="url(#wink-{theme})"/>
 
   <text x="672" y="105" fill="{c['bright']}" font-family="{FONT}" font-size="14" font-weight="800" letter-spacing="0.6">linux runtime</text>
-  <circle cx="904" cy="100" r="4" fill="{c['border']}">
-    <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/>
-  </circle>
   <line x1="650" y1="118" x2="930" y2="118" stroke="{c['border']}" stroke-width="1.3" filter="url(#wink-{theme})"/>
 
   <!-- Embedded monochrome sketch cat illustration -->

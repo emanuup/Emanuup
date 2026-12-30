@@ -247,9 +247,6 @@ def render_svg(theme: str, clouds: list[list[tuple[float, float]]]) -> str:
         f'<circle cx="78" cy="36" r="5.5" fill="none" stroke="{t["border"]}" stroke-width="1.6"/>',
         f'<text x="{W / 2:.0f}" y="41" text-anchor="middle" font-family="{FONT}" font-size="14" '
         f'font-weight="700" letter-spacing="1" fill="{t["text"]}">vim profile.yml</text>',
-        # Small manga page/chapter stamp on top right
-        f'<text x="{W - 34}" y="40" text-anchor="end" font-family="{FONT}" font-size="11" '
-        f'letter-spacing="1.2" fill="{t["muted"]}">VOL.01 // 1-BIT INK</text>',
         f'<line x1="20" y1="65" x2="{W - 24}" y2="65" stroke="{t["border"]}" stroke-width="1.6" filter="url(#ink-{theme})"/>',
         # LEFT MANGA PANEL: VISUAL.MAP
         f'<rect x="38" y="92" width="414" height="474" rx="4" fill="{t["shadow"]}" fill-opacity="{t["shadow_op"]}"/>',
